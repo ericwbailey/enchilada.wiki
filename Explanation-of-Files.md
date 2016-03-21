@@ -3,6 +3,8 @@ Explains the function of various project files.
 
 ## Project Root
 
+Files contained in the [top-level directory of the project on the master branch](https://github.com/ericwbailey/boilerplate):
+
 [`.editorconfig`](https://github.com/ericwbailey/boilerplate/blob/master/.editorconfig) Helps to define a consistent coding style between different developers and code editors. [More info](http://editorconfig.org/)
 
 [`.gitignore`](https://github.com/ericwbailey/boilerplate/blob/master/.gitignore) Tells Git which files and directories to leave out of source control. [More info](https://help.github.com/articles/ignoring-files/)
