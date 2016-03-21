@@ -11,7 +11,7 @@ Files contained in the [top-level directory on the project's master branch](http
 
 [`.htmlhintrc`](https://github.com/ericwbailey/boilerplate/blob/master/.htmlhintrc) Provides warnings for common HTML errors. [More info](http://htmlhint.com/)
 
-[`.proselintrc`](https://github.com/ericwbailey/boilerplate/blob/master/.proselintrc) Provides warnings for common HTML errors. [More info](http://proselint.com/)
+[`.proselintrc`](https://github.com/ericwbailey/boilerplate/blob/master/.proselintrc) Provides warnings for common writing errors. [More info](http://proselint.com/)
 
 [`LICENSE`](https://github.com/ericwbailey/boilerplate/blob/master/LICENSE) Provides full legal disclosure for the project. [More info](http://choosealicense.com/)
 
