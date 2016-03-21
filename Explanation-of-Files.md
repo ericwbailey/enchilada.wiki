@@ -1,3 +1,3 @@
-**[`.editorconfig`](https://github.com/ericwbailey/boilerplate/blob/master/.editorconfig)**
+[`.editorconfig`](https://github.com/ericwbailey/boilerplate/blob/master/.editorconfig) Helps to define a consistent coding style between different developers and applications. [More info](http://editorconfig.org/)
 
-Helps to define a consistent coding style between different developers and applications. [More info](http://editorconfig.org/)
+[`.gitignore`](https://github.com/ericwbailey/boilerplate/blob/master/.gitignore) Tells Git which files and directories to leave out of source control. [More info](https://help.github.com/articles/ignoring-files/)
