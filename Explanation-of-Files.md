@@ -3,7 +3,7 @@ Explains the function of various project files.
 
 ## Project Root
 
-Files contained in the [top-level directory of the project on the master branch](https://github.com/ericwbailey/boilerplate):
+Files contained in the [top-level directory on the project's master branch](https://github.com/ericwbailey/boilerplate):
 
 [`.editorconfig`](https://github.com/ericwbailey/boilerplate/blob/master/.editorconfig) Helps to define a consistent coding style between different developers and code editors. [More info](http://editorconfig.org/)
 
