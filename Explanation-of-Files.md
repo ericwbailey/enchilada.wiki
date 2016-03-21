@@ -1,3 +1,13 @@
-[`.editorconfig`](https://github.com/ericwbailey/boilerplate/blob/master/.editorconfig) Helps to define a consistent coding style between different developers and applications. [More info](http://editorconfig.org/)
+[`.editorconfig`](https://github.com/ericwbailey/boilerplate/blob/master/.editorconfig) Helps to define a consistent coding style between different developers and code editors. [More info](http://editorconfig.org/)
 
 [`.gitignore`](https://github.com/ericwbailey/boilerplate/blob/master/.gitignore) Tells Git which files and directories to leave out of source control. [More info](https://help.github.com/articles/ignoring-files/)
+
+[`.htmlhintrc`](https://github.com/ericwbailey/boilerplate/blob/master/.htmlhintrc) Provides warnings for common HTML errors. [More info](http://htmlhint.com/)
+
+[`.proselintrc`](https://github.com/ericwbailey/boilerplate/blob/master/.proselintrc) Provides warnings for common HTML errors. [More info](http://proselint.com/)
+
+[`LICENSE`](https://github.com/ericwbailey/boilerplate/blob/master/LICENSE) Provides full legal disclosure for the project. [More info](http://choosealicense.com/)
+
+[`labels.json`](https://github.com/ericwbailey/boilerplate/blob/master/labels.json) Uses git-labelmaker to create standardized Github labels for Issues and Pull Requests. [More info](https://medium.com/@dave_lunny/sane-github-labels-c5d2e6004b63#.1apdqkxpc)
+
+[`package.json`](https://github.com/ericwbailey/boilerplate/blob/master/package.json) Contains project metadata used to give information to npm that allows it to identify the project as well as handle the project's dependencies. [More info](https://docs.npmjs.com/files/package.json)
