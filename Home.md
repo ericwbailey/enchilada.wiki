@@ -5,6 +5,6 @@
 - [Global Project Variables](https://github.com/ericwbailey/boilerplate/wiki/Global-Project-Variables)
     1. [Project-wide](https://github.com/ericwbailey/boilerplate/wiki/Global-Project-Variables#project-wide)
     - [Social Media](https://github.com/ericwbailey/boilerplate/wiki/Global-Project-Variables#social-media)
-    - [Windows Jump List Tasks](https://github.com/ericwbailey/boilerplate/wiki/Global-Project-Variables#windows-jump-list-tasks)
+    - [Windows Pinned Site Jump List Tasks](https://github.com/ericwbailey/boilerplate/wiki/Global-Project-Variables#windows-pinned-site-jump-list-tasks)
     - [Apps](https://github.com/ericwbailey/boilerplate/wiki/Global-Project-Variables#apps)
     - [Analytics](https://github.com/ericwbailey/boilerplate/wiki/Global-Project-Variables#analytics)
