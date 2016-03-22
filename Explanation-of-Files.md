@@ -8,6 +8,10 @@ Files contained in the [top-level directory on the project's master branch](http
 - [`.editorconfig`](https://github.com/ericwbailey/boilerplate/blob/master/.editorconfig) Helps to define a consistent coding style between different developers and code editors. [More info](http://editorconfig.org/)
 - [`.gitignore`](https://github.com/ericwbailey/boilerplate/blob/master/.gitignore) Tells Git which files and directories to leave out of source control. [More info](https://help.github.com/articles/ignoring-files/)
 - [`.htmlhintrc`](https://github.com/ericwbailey/boilerplate/blob/master/.htmlhintrc) Provides warnings for common HTML errors. [More info](http://htmlhint.com/)
+- [`CNAME`](https://github.com/ericwbailey/boilerplate/blob/master/CNAME) Used to associate [Github Pages](https://pages.github.com/) with the domain you have registered. [More info](https://help.github.com/articles/setting-up-your-pages-site-repository/)
+
+
+https://help.github.com/articles/setting-up-your-pages-site-repository/
 - [`.proselintrc`](https://github.com/ericwbailey/boilerplate/blob/master/.proselintrc) Provides warnings for common writing errors. [More info](http://proselint.com/)
 - [`LICENSE`](https://github.com/ericwbailey/boilerplate/blob/master/LICENSE) Provides full legal disclosure for the project. [More info](http://choosealicense.com/)
 - [`labels.json`](https://github.com/ericwbailey/boilerplate/blob/master/labels.json) Uses [git-labelmaker](https://github.com/himynameisdave/git-labelmaker) to create standardized Github labels for Issues and Pull Requests. [More info](https://medium.com/@dave_lunny/sane-github-labels-c5d2e6004b63#.1apdqkxpc)
