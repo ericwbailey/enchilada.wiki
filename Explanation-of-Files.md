@@ -15,6 +15,6 @@ Files contained in the [top-level directory on the project's master branch](http
 
 [`LICENSE`](https://github.com/ericwbailey/boilerplate/blob/master/LICENSE) Provides full legal disclosure for the project. [More info](http://choosealicense.com/)
 
-[`labels.json`](https://github.com/ericwbailey/boilerplate/blob/master/labels.json) Uses git-labelmaker to create standardized Github labels for Issues and Pull Requests. [More info](https://medium.com/@dave_lunny/sane-github-labels-c5d2e6004b63#.1apdqkxpc)
+[`labels.json`](https://github.com/ericwbailey/boilerplate/blob/master/labels.json) Uses [git-labelmaker](https://github.com/himynameisdave/git-labelmaker) to create standardized Github labels for Issues and Pull Requests. [More info](https://medium.com/@dave_lunny/sane-github-labels-c5d2e6004b63#.1apdqkxpc)
 
-[`package.json`](https://github.com/ericwbailey/boilerplate/blob/master/package.json) Contains project metadata used to give information to npm that allows it to identify the project as well as handle the project's dependencies. [More info](https://docs.npmjs.com/files/package.json)
+[`package.json`](https://github.com/ericwbailey/boilerplate/blob/master/package.json) Contains project metadata used to give information to [npm](https://www.npmjs.com/) that allows it to identify the project as well as handle the project's dependencies. [More info](https://docs.npmjs.com/files/package.json)
