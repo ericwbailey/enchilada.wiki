@@ -6,9 +6,9 @@ Find/replace these variables to update Boilerplate to match your new project. No
 
 - `$$projectTitle` Project title
 - `$$projectDomain` Project URL
-- `$$projectGithubPath` Path name that reflects project name, used in Github project URL
 - `$$projectAuthor` Project author
 - `$$projectDescription` Project description
+- `$$projectGithubPath` Path name that reflects project name, used in Github project URL
 - `$$projectColor` Main project color in hexadecimal, used for OS chrome coloring, etc.
 
 
@@ -27,10 +27,10 @@ Find/replace these variables to update Boilerplate to match your new project. No
 
 ## Apps
 
-- `$$iosAppId` iOS app ID number
-- `$$chromeAppId` Chrome app ID number
+- `$$iosAppID` iOS app ID number
+- `$$chromeAppID` Chrome app ID number
 
 
 ## Analytics
 
-- `$$googleAnalyticsSiteID` The project's site Google Analytics site ID (UA-XXXXX-X)
+- `$$googleAnalyticsID` The project's site Google Analytics site ID (UA-XXXXX-X)
