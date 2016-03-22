@@ -1,4 +1,4 @@
-Explains the function of various project files.
+Information about the function of various project files.
 
 
 ## Project Root
