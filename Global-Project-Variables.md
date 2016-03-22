@@ -6,9 +6,10 @@ Find/replace these variables to update Boilerplate to match your new project. No
 
 - `$$projectFullTitle` Full project title
 - `$$projectShortTitle` Truncated version of the project title, used where character limits can apply (Web clips, etc.)
+- `$$projectFullDescription` Full description of the project,
+- `$$projectShortDescription` Truncated description of the project, used where character limits can apply (app banners, etc.)
 - `$$projectURL` Project URL, complete with protocol (`http://`) and domain (`www.`)
 - `$$projectAuthor` Project author
-- `$$projectDescription` Full description of the project
 - `$$projectGithubPath` Path name that reflects project name, used in Github project URL
 - `$$projectColor` Main project color in hexadecimal, used for OS chrome coloring, theming, etc.
 
@@ -16,10 +17,10 @@ Find/replace these variables to update Boilerplate to match your new project. No
 ## Social Media
 
 - `$$siteTwitter` Project's official Twitter account, remember to include @ sign
-- `$$authorTwitter` Project page's author, if applicable. Remember to include @ sign
+- `$$authorTwitter` Project page's author, if applicable, remember to include @ sign
 
 
-## Windows Jump List Tasks
+## Windows Pinned Site [Jump List Tasks](https://msdn.microsoft.com/en-us/library/gg131029.aspx)
 
 - `$$jumpListTask` Jump List Task name
 - `$$jumpListPage` Jump List Task destination
