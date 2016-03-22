@@ -5,7 +5,7 @@ Find/replace these variables to update Boilerplate to match your new project. No
 ## Project-wide
 
 - `$$projectTitle` Project title
-- `$$projectDomain` Project URL
+- `$$projectURL` Project URL, complete with protocol (`http://`) and domain (`www.`)
 - `$$projectAuthor` Project author
 - `$$projectDescription` Project description
 - `$$projectGithubPath` Path name that reflects project name, used in Github project URL
