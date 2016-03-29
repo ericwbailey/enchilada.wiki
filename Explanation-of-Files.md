@@ -6,10 +6,11 @@ Information about the function of various project files.
 Files contained in the [top-level directory on the project's master branch](https://github.com/ericwbailey/boilerplate):
 
 - [`.editorconfig`](https://github.com/ericwbailey/boilerplate/blob/master/.editorconfig) Helps to define a consistent coding style between different developers and code editors. [More info](http://editorconfig.org/)
+- [`CNAME`](https://github.com/ericwbailey/boilerplate/blob/master/CNAME) Used to associate [Github Pages](https://pages.github.com/) with the domain you have registered. [More info](https://help.github.com/articles/setting-up-your-pages-site-repository/)
 - [`.gitignore`](https://github.com/ericwbailey/boilerplate/blob/master/.gitignore) Tells Git which files and directories to leave out of source control. [More info](https://help.github.com/articles/ignoring-files/)
 - [`.htmlhintrc`](https://github.com/ericwbailey/boilerplate/blob/master/.htmlhintrc) Provides warnings for common HTML errors. [More info](http://htmlhint.com/)
-- [`CNAME`](https://github.com/ericwbailey/boilerplate/blob/master/CNAME) Used to associate [Github Pages](https://pages.github.com/) with the domain you have registered. [More info](https://help.github.com/articles/setting-up-your-pages-site-repository/)
-- [`.proselintrc`](https://github.com/ericwbailey/boilerplate/blob/master/.proselintrc) Provides warnings for common writing errors. [More info](http://proselint.com/)
-- [`LICENSE`](https://github.com/ericwbailey/boilerplate/blob/master/LICENSE) Provides full legal disclosure for the project. [More info](http://choosealicense.com/)
+- [`.jshintrc`](https://github.com/ericwbailey/boilerplate/blob/master/.jshintrc) Provides warnings for common JavaScript errors. [More info](http://jshint.com/about/)
 - [`labels.json`](https://github.com/ericwbailey/boilerplate/blob/master/labels.json) Uses [git-labelmaker](https://github.com/himynameisdave/git-labelmaker) to create standardized Github labels for Issues and Pull Requests. [More info](https://medium.com/@dave_lunny/sane-github-labels-c5d2e6004b63#.1apdqkxpc)
+- [`LICENSE`](https://github.com/ericwbailey/boilerplate/blob/master/LICENSE) Provides full legal disclosure for the project. [More info](http://choosealicense.com/)
 - [`package.json`](https://github.com/ericwbailey/boilerplate/blob/master/package.json) Contains project metadata used to give information to [npm](https://www.npmjs.com/) that allows it to identify the project as well as handle the project's dependencies. [More info](https://docs.npmjs.com/files/package.json)
+- [`.proselintrc`](https://github.com/ericwbailey/boilerplate/blob/master/.proselintrc) Provides warnings for common writing errors. [More info](http://proselint.com/)
