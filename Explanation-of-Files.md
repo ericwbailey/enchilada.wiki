@@ -1,9 +1,9 @@
-Information about the function of various project files.
+Information about the function of various project files on the [project's master branch](https://github.com/ericwbailey/boilerplate).
 
 
 ## Project Root
 
-Files contained in the [top-level directory on the project's master branch](https://github.com/ericwbailey/boilerplate):
+Files contained in the [top-level directory](https://github.com/ericwbailey/boilerplate):
 
 ### Configuration
 - [`.editorconfig`](https://github.com/ericwbailey/boilerplate/blob/master/.editorconfig) Helps to define a consistent coding style between different developers and code editors. [[More info](http://editorconfig.org/)]
