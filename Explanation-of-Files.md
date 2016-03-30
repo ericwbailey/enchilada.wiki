@@ -7,7 +7,7 @@ Files contained in the [top-level directory on the project's master branch](http
 
 ### Configuration
 - [`.editorconfig`](https://github.com/ericwbailey/boilerplate/blob/master/.editorconfig) Helps to define a consistent coding style between different developers and code editors. [More info](http://editorconfig.org/)
-- [`.htmlhintrc`](https://github.com/ericwbailey/boilerplate/blob/master/.htmlhintrc) Provides warnings for common HTML errors. [More info](http://htmlhint.com/)
+- [`.htmlhintrc`](https://github.com/ericwbailey/boilerplate/blob/master/.htmlhintrc) Provides warnings for common HTML errors. [[More info](http://htmlhint.com/)]
 - [`.jshintrc`](https://github.com/ericwbailey/boilerplate/blob/master/.jshintrc) Provides warnings for common JavaScript errors. [More info](http://jshint.com/about/)
 - [`.proselintrc`](https://github.com/ericwbailey/boilerplate/blob/master/.proselintrc) Provides warnings for common writing errors. [More info](http://proselint.com/)
 
