@@ -5,7 +5,7 @@ Information about the function of various project files on the [project's master
 
 Files contained in the [top-level directory](https://github.com/ericwbailey/boilerplate):
 
-### Configuration
+### Editing and Linting 
 - [`.csslintrc`](https://github.com/ericwbailey/boilerplate/blob/master/.csslintrc) Provides warnings for common JavaScript errors. [[More info](https://github.com/CSSLint/csslint)]
 - [`.editorconfig`](https://github.com/ericwbailey/boilerplate/blob/master/.editorconfig) Helps to define a consistent coding style between different developers and code editors. [[More info](http://editorconfig.org/)]
 - [`.htmlhintrc`](https://github.com/ericwbailey/boilerplate/blob/master/.htmlhintrc) Provides warnings for common HTML errors. [[More info](http://htmlhint.com/)]
