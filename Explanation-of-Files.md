@@ -11,6 +11,7 @@ Files contained in the [top-level directory](https://github.com/ericwbailey/boil
 - [`.htmlhintrc`](https://github.com/ericwbailey/boilerplate/blob/master/.htmlhintrc) Provides warnings for common HTML errors. [[More info](http://htmlhint.com/)]
 - [`.jshintrc`](https://github.com/ericwbailey/boilerplate/blob/master/.jshintrc) Provides warnings for common JavaScript errors. [[More info](http://jshint.com/about/)]
 - [`.proselintrc`](https://github.com/ericwbailey/boilerplate/blob/master/.proselintrc) Provides warnings for common writing errors. [[More info](http://proselint.com/)]
+- [`.scss-lint.yml`](https://github.com/ericwbailey/boilerplate/blob/master/.scss-lint.yml) Provides warnings for common Sass errors. [[More info](https://github.com/brigade/scss-lint)]
 
 ### Git/GitHub
 - [`.gitignore`](https://github.com/ericwbailey/boilerplate/blob/master/.gitignore) Tells Git which files and directories to leave out of source control. [[More info](https://help.github.com/articles/ignoring-files/)]
