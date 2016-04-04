@@ -21,3 +21,11 @@ Files contained in the [top-level directory](https://github.com/ericwbailey/boil
 ### App/Website
 - [`CNAME`](https://github.com/ericwbailey/boilerplate/blob/master/CNAME) Used to associate [Github Pages](https://pages.github.com/) with the domain you have registered. [[More info](https://help.github.com/articles/setting-up-your-pages-site-repository/)]
 - [`package.json`](https://github.com/ericwbailey/boilerplate/blob/master/package.json) Contains project metadata used to give information to [npm](https://www.npmjs.com/) that allows it to identify the project as well as handle the project's dependencies. [[More info](https://docs.npmjs.com/files/package.json)]
+
+
+## Generated Files
+
+Files created from different processes and scripts that aren't included in the initial repo.
+
+- `node_modules/` Directory containing various dependencies used by Node/NPM to assorted different tasks [[More info](https://nodejs.org/docs/v0.4.1/api/modules.html#modules)]
+- `.sass-cache/` Contains a temporary cache used by Sass to make compiling faster [[More info](http://stackoverflow.com/questions/14934800/why-does-sass-cache-folder-get-created)]
