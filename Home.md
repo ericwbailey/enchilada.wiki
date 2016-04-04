@@ -1,6 +1,6 @@
 # Table of Contents
 
-1. First Time Setup
+1. [First Time Setup](https://github.com/ericwbailey/boilerplate/wiki/First-Time-Setup)
 - [Global Project Variables](https://github.com/ericwbailey/boilerplate/wiki/Global-Project-Variables)
     1. [Project-wide](https://github.com/ericwbailey/boilerplate/wiki/Global-Project-Variables#project-wide)
     - [Social Media](https://github.com/ericwbailey/boilerplate/wiki/Global-Project-Variables#social-media)
