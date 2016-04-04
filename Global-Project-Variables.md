@@ -4,7 +4,7 @@ Find/replace these variables to update Boilerplate to match your new project. No
 
 ## Project-wide
 
-1. [ ] `$$projectFullTitle` Full project title
+- [ ] `$$projectFullTitle` Full project title
 - [ ]`$$projectShortTitle` Truncated version of the project title, used where character limits can apply (Web clips, etc.)
 - [ ]`$$projectFullDescription` Full description of the project. Remember to manually update GitHub's repo description to match.
 - [ ]`$$projectShortDescription` Truncated description of the project, used where character limits can apply (app banners, etc.)
@@ -16,13 +16,13 @@ Find/replace these variables to update Boilerplate to match your new project. No
 
 ## Social Media
 
-1. [ ] `$$siteTwitter` Project's official Twitter account, remember to include @ sign
+- [ ] `$$siteTwitter` Project's official Twitter account, remember to include @ sign
 - [ ] `$$authorTwitter` Project page's author, if applicable, remember to include @ sign
 
 
 ## Windows Pinned Site [Jump List Tasks](https://msdn.microsoft.com/en-us/library/gg131029.aspx)
 
-1. [ ] `$$jumpListTask` Jump List Task name
+- [ ] `$$jumpListTask` Jump List Task name
 - [ ] `$$jumpListPage` Jump List Task destination
 - [ ] `$$jumpListIcon` Jump List Task icon
 
