@@ -6,10 +6,10 @@ Find/replace these variables to update Boilerplate to match your new project. No
 
 - `$$projectFullTitle` Full project title
 - `$$projectShortTitle` Truncated version of the project title, used where character limits can apply (Web clips, etc.)
-- `$$projectFullDescription` Full description of the project,
+- `$$projectFullDescription` Full description of the project. Remember to manually update GitHub's repo description to match.
 - `$$projectShortDescription` Truncated description of the project, used where character limits can apply (app banners, etc.)
 - `$$projectAuthor` Project author
-- `$$projectURL` Project URL, don't include protocol (`http://`) or domain (`www.`)
+- `$$projectURL` Project URL, don't include protocol (`http://`) or domain (`www.`). Remember to manually update GitHub's repo description to match.
 - `$$projectGithubPath` Path name that reflects project name, used in Github project URL
 - `$$projectColor` Main project color in hexadecimal, used for OS chrome coloring, theming, etc.
 
