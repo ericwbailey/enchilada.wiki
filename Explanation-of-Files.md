@@ -15,6 +15,7 @@ Files contained in the [top-level directory](https://github.com/ericwbailey/boil
 - [`.scss-lint.yml`](https://github.com/ericwbailey/boilerplate/blob/master/.scss-lint.yml) Provides warnings for common Sass errors. [[More info](https://github.com/brigade/scss-lint)]
 
 ### Git/GitHub
+- [`CHANGELOG.md`](https://github.com/ericwbailey/boilerplate/blob/master/CHANGELOG.md) A curated, chronologically ordered list of notable changes for each version of a project. [[More info](http://keepachangelog.com/)]
 - [`.gitignore`](https://github.com/ericwbailey/boilerplate/blob/master/.gitignore) Tells Git which files and directories to leave out of source control. [[More info](https://help.github.com/articles/ignoring-files/)]
 - [`labels.json`](https://github.com/ericwbailey/boilerplate/blob/master/labels.json) Uses [git-labelmaker](https://github.com/himynameisdave/git-labelmaker) to create standardized Github labels for Issues and Pull Requests. [[More info](https://medium.com/@dave_lunny/sane-github-labels-c5d2e6004b63#.1apdqkxpc)]
 - [`LICENSE`](https://github.com/ericwbailey/boilerplate/blob/master/LICENSE) Provides full legal disclosure for the project. [[More info](http://choosealicense.com/)]
@@ -29,4 +30,4 @@ Files contained in the [top-level directory](https://github.com/ericwbailey/boil
 Files created from different processes and scripts that aren't included in the initial repo.
 
 - `node_modules/` Directory containing various dependencies used by Node/NPM to assorted different tasks [[More info](https://nodejs.org/docs/v0.4.1/api/modules.html#modules)]
-- `.sass-cache/` Contains a temporary cache used by Sass to make compiling faster [[More info](http://stackoverflow.com/questions/14934800/why-does-sass-cache-folder-get-created)]
+- `.sass-cache/` Directory containing a temporary cache used by Sass to make compiling faster [[More info](http://stackoverflow.com/questions/14934800/why-does-sass-cache-folder-get-created)]
