@@ -5,7 +5,7 @@ Follow these steps to prepare you project:
 - Pick a [suitable license](http://choosealicense.com/) and update [`LICENSE`](https://github.com/ericwbailey/boilerplate/blob/master/LICENSE)
 - Find/replace all applicable [Global Project Variables](https://github.com/ericwbailey/boilerplate/wiki/Global-Project-Variables)
 - Tweak [linters](https://github.com/ericwbailey/boilerplate/wiki/Explanation-of-Files#editing-and-linting) as desired
-- Update the [change log](https://github.com/ericwbailey/boilerplate/blob/master/CHANGELOG.md)
+- Update the [Change Log](https://github.com/ericwbailey/boilerplate/blob/master/CHANGELOG.md)
 - Run [`git-labelmaker`](https://github.com/himynameisdave/git-labelmaker) to update the project labels
 - Update [`README.md`](https://github.com/ericwbailey/boilerplate/blob/master/README.md)
 - Update [`package.json`](https://github.com/ericwbailey/boilerplate/blob/master/package.json)
