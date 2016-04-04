@@ -2,10 +2,10 @@
 
 1. [Explanation of Files](https://github.com/ericwbailey/boilerplate/wiki/Explanation-of-Files)
     1. [Project Root](https://github.com/ericwbailey/boilerplate/wiki/Explanation-of-Files#project-root)
+    - [Generated Files](https://github.com/ericwbailey/boilerplate/wiki/Explanation-of-Files#generated-files)
 - [Global Project Variables](https://github.com/ericwbailey/boilerplate/wiki/Global-Project-Variables)
     1. [Project-wide](https://github.com/ericwbailey/boilerplate/wiki/Global-Project-Variables#project-wide)
     - [Social Media](https://github.com/ericwbailey/boilerplate/wiki/Global-Project-Variables#social-media)
     - [Windows Pinned Site Jump List Tasks](https://github.com/ericwbailey/boilerplate/wiki/Global-Project-Variables#windows-pinned-site-jump-list-tasks)
     - [Apps](https://github.com/ericwbailey/boilerplate/wiki/Global-Project-Variables#apps)
     - [Analytics](https://github.com/ericwbailey/boilerplate/wiki/Global-Project-Variables#analytics)
-- [Generated Files](https://github.com/ericwbailey/boilerplate/wiki/Explanation-of-Files#generated-files)
