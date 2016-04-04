@@ -4,7 +4,7 @@ Find/replace these variables to update Boilerplate to match your new project. No
 
 ## Project-wide
 
-- `$$projectFullTitle` Full project title
+1. [ ] `$$projectFullTitle` Full project title
 - `$$projectShortTitle` Truncated version of the project title, used where character limits can apply (Web clips, etc.)
 - `$$projectFullDescription` Full description of the project. Remember to manually update GitHub's repo description to match.
 - `$$projectShortDescription` Truncated description of the project, used where character limits can apply (app banners, etc.)
