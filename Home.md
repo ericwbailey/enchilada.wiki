@@ -2,7 +2,7 @@
 
 1. [First Time Setup](https://github.com/ericwbailey/boilerplate/wiki/First-Time-Setup)
 - [Global Project Variables](https://github.com/ericwbailey/boilerplate/wiki/Global-Project-Variables)
-    1. [Project-wide](https://github.com/ericwbailey/boilerplate/wiki/Global-Project-Variables#project-wide)
+    1. [Project](https://github.com/ericwbailey/boilerplate/wiki/Global-Project-Variables#project)
     - [Social Media](https://github.com/ericwbailey/boilerplate/wiki/Global-Project-Variables#social-media)
     - [Windows Pinned Site Jump List Tasks](https://github.com/ericwbailey/boilerplate/wiki/Global-Project-Variables#windows-pinned-site-jump-list-tasks)
     - [Apps](https://github.com/ericwbailey/boilerplate/wiki/Global-Project-Variables#apps)
