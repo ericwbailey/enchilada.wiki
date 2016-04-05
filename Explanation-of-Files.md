@@ -37,4 +37,4 @@ Files created from different processes and scripts that aren't included in the i
 
 
 ## `src/`
-This directory is where source files are placed and edited. Command line tasks will take these files and stitch the production site together using them.
+This directory is where source files are placed and edited. Command line tasks will take these files and stitch the production site together using them, placing the output in `dist/`
