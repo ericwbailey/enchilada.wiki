@@ -26,7 +26,7 @@ Files contained in the [top-level directory](https://github.com/ericwbailey/boil
 - [`package.json`](https://github.com/ericwbailey/boilerplate/blob/master/package.json) Contains project metadata used to give information to [npm](https://www.npmjs.com/) that allows it to identify the project as well as handle the project's dependencies. [[More info](https://docs.npmjs.com/files/package.json)]
 
 
-## Generated Files
+### Generated Files
 
 Files created from different processes and scripts that aren't included in the initial repo.
 
@@ -35,5 +35,6 @@ Files created from different processes and scripts that aren't included in the i
 - `npm-debug.log` A record of errors when trying to work with [NPM](https://www.npmjs.com/). Useful for [submitting bug reports](https://github.com/ericwbailey/boilerplate/blob/master/CONTRIBUTING.md#submitting-bug-reports).
 - `.sass-cache/` Directory containing a temporary cache used by Sass to make compiling faster [[More info](http://stackoverflow.com/questions/14934800/why-does-sass-cache-folder-get-created)]
 
-### `src/`
+
+## `src/`
 This directory is where source files are placed and edited. Command line tasks will take these files and stitch the production site together using them.
