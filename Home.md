@@ -10,4 +10,4 @@
     - [Analytics](https://github.com/ericwbailey/boilerplate/wiki/Global-Project-Variables#analytics)
 - [Explanation of Files](https://github.com/ericwbailey/boilerplate/wiki/Explanation-of-Files)
     1. [Project Root](https://github.com/ericwbailey/boilerplate/wiki/Explanation-of-Files#project-root)
-    - [Generated Files](https://github.com/ericwbailey/boilerplate/wiki/Explanation-of-Files#generated-files)
+    - [src/](https://github.com/ericwbailey/boilerplate/wiki/Explanation-of-Files#src)
