@@ -3,7 +3,7 @@ Information about the function of various project files on the [project's master
 
 ## Project Root
 
-Files contained in the [top-level directory](https://github.com/ericwbailey/boilerplate):
+Files contained in the [top-level directory](https://github.com/ericwbailey/boilerplate) on the master branch:
 
 ### Editing and Linting 
 - [`.csslintrc`](https://github.com/ericwbailey/boilerplate/blob/master/.csslintrc) Provides warnings for common CSS errors. Ideally you won't have to be editing CSS, but if you do, this will help. [[More info](https://github.com/CSSLint/csslint)]
