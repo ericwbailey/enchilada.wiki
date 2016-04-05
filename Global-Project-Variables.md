@@ -17,7 +17,7 @@ Find/replace these variables to update Boilerplate to match your new project. No
 
 ## GitHub
 - `$$githubTitle`: Project name that reflects project's URL-friendly name on GitHub. Ex: `https://github.com/ericwbailey/boilerplate/`**`magical-fishing-simulator-2000`**`/`
-- `$$githubAuthor`: Project author's GitHub username. Ex: `https://github.com/**ericwbailey**/boilerplate/magical-fishing-simulator-2000/`
+- `$$githubAuthor`: Project author's GitHub username. Ex: `https://github.com/`**`ericwbailey`**`/boilerplate/magical-fishing-simulator-2000/`
 
 
 ## Social Media
