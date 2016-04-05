@@ -7,7 +7,7 @@ Find/replace these variables to update Boilerplate to match your new project. No
 - `$$projectFullTitle`: Full project title. Ex: "Magical Fishing Simulator 2000"
 - `$$projectShortTitle`: Truncated version of the project title, used where character limits can apply (Web clips, etc.). Ex: "Magical Fishing"
 - `$$projectAuthor`: Project author. Ex: "Eric Bailey"
-- `$$projectAuthorEmail`: Project author's email address. Ex: "eric.w.bailey@gmail.com"
+- `$$projectAuthorEmail`: Project author's email address. Ex: "eric.w.bailey​@​gmail.com"
 - `$$projectAuthorURL`: Project author's personal webpage (can be social media profile page). Ex: <http://ericwbailey.com>
 - `$$projectFullDescription`: Full description of the project. Remember to manually update GitHub's repo description to match. Ex: "A simple game about fishing in a fantasy world. Use spells and magical artifacts to catch the big one!"
 - `$$projectShortDescription` Truncated description of the project, used where character limits can apply (app banners, etc.). Ex: ""A game about fantasy world fishing."
