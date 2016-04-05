@@ -30,5 +30,5 @@ Files contained in the [top-level directory](https://github.com/ericwbailey/boil
 
 Files created from different processes and scripts that aren't included in the initial repo.
 
-- `node_modules/` Directory containing various dependencies used by Node/NPM to assorted different tasks [[More info](https://nodejs.org/docs/v0.4.1/api/modules.html#modules)]
+- `node_modules/` Directory containing various dependencies used by Node/NPM for assorted tasks [[More info](https://nodejs.org/docs/v0.4.1/api/modules.html#modules)]
 - `.sass-cache/` Directory containing a temporary cache used by Sass to make compiling faster [[More info](http://stackoverflow.com/questions/14934800/why-does-sass-cache-folder-get-created)]
