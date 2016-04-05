@@ -10,7 +10,7 @@ Find/replace these variables to update Boilerplate to match your new project. No
 - `$$projectAuthorEmail`: Project author's email address. Ex: "eric.w.bailey​@​gmail.com"
 - `$$projectAuthorURL`: Project author's personal webpage (can be social media profile page). Ex: <http://ericwbailey​.​com>
 - `$$projectFullDescription`: Full description of the project. Remember to manually update GitHub's repo description to match. Ex: "A simple game about fishing in a fantasy world. Use spells and magical artifacts to catch the big one!"
-- `$$projectShortDescription` Truncated description of the project, used where character limits can apply (app banners, etc.). Ex: ""A game about fantasy world fishing."
+- `$$projectShortDescription` Truncated description of the project, used where character limits can apply (app banners, etc.). Ex: "A game about fantasy world fishing."
 - `$$projectURL`: Project URL, don't include protocol (`http://`) or domain (`www.`). Remember to manually update GitHub's repo description to match. Ex: http://**fishingsimulator2000**.com
 - `$$projectColor`: Main project color in hexadecimal, used for OS chrome coloring, theming, etc. Ex: "#e313be"
 
