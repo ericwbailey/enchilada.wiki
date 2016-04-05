@@ -11,3 +11,4 @@
 - [Explanation of Files](https://github.com/ericwbailey/boilerplate/wiki/Explanation-of-Files)
     1. [Project Root](https://github.com/ericwbailey/boilerplate/wiki/Explanation-of-Files#project-root)
     - [src/](https://github.com/ericwbailey/boilerplate/wiki/Explanation-of-Files#src)
+- [Command Line Tasks](https://github.com/ericwbailey/boilerplate/wiki/Command-Line-Tasks)
