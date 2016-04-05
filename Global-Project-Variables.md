@@ -14,11 +14,11 @@ Find/replace these variables to update Boilerplate to match your new project. No
 - `$$projectURL` Project URL, don't include protocol (`http://`) or domain (`www.`). Remember to manually update GitHub's repo description to match.
 - `$$projectColor` Main project color in hexadecimal, used for OS chrome coloring, theming, etc.
 
+
 ## GitHub
+- `$$githubTitle` Project name that reflects project's URL-friendly name on GitHub
 - `$$githubAuthor` Project author's GitHub username
 - `$$githubPath` Path name that reflects project name, used in Github project URL
-- `$$githubTitle` Project name that reflects project's URL-friendly name on GitHub
-
 
 
 ## Social Media
