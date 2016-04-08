@@ -23,7 +23,9 @@ Files contained in the [top-level directory](https://github.com/ericwbailey/boil
 
 ### App/Website
 - [`CNAME`](https://github.com/ericwbailey/boilerplate/blob/master/CNAME) Used to associate [Github Pages](https://pages.github.com/) with the domain you have registered. [[More info](https://help.github.com/articles/setting-up-your-pages-site-repository/)]
+- [`.nvmrc`](https://github.com/ericwbailey/boilerplate/blob/master/.nvmrc) Specifies which version of [Node](https://nodejs.org/en/) the project uses, for use with the automatic Node version manager program rbenv. [[More info](https://github.com/creationix/nvm)]
 - [`package.json`](https://github.com/ericwbailey/boilerplate/blob/master/package.json) Contains project metadata used to give information to [npm](https://www.npmjs.com/) that allows it to identify the project as well as handle the project's dependencies. [[More info](https://docs.npmjs.com/files/package.json)]
+- [`.ruby-version`](https://github.com/ericwbailey/boilerplate/blob/master/.ruby-version) Specifies which version of [Ruby](https://www.ruby-lang.org/en/) the project uses, for use with the automatic Ruby version manager program rbenv. [[More info](https://github.com/rbenv/rbenv)]
 
 
 ### Generated Files
