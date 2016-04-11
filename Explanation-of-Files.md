@@ -6,36 +6,36 @@ Information about the function of various project files on the [project's master
 Files contained in the [top-level directory](https://github.com/ericwbailey/boilerplate) on the master branch:
 
 ### Editing and Linting 
-- [`.csslintrc`](https://github.com/ericwbailey/boilerplate/blob/master/.csslintrc) Provides warnings for common CSS errors. Ideally you won't have to be editing CSS, but if you do, this will help. [[More info](https://github.com/CSSLint/csslint)]
-- [`.editorconfig`](https://github.com/ericwbailey/boilerplate/blob/master/.editorconfig) Helps to define a consistent coding style between different developers and code editors. [[More info](http://editorconfig.org/)]
-- [`.htmlhintrc`](https://github.com/ericwbailey/boilerplate/blob/master/.htmlhintrc) Provides warnings for common HTML errors. [[More info](http://htmlhint.com/)]
-- [`.jshintrc`](https://github.com/ericwbailey/boilerplate/blob/master/.jshintrc) Provides warnings for common JavaScript errors. [[More info](http://jshint.com/about/)]
-- [`.proselintrc`](https://github.com/ericwbailey/boilerplate/blob/master/.proselintrc) Provides warnings for common writing errors. [[More info](http://proselint.com/)]
-- [`.remarkrc`](https://github.com/ericwbailey/boilerplate/blob/master/.remarkrc) Provides warnings for common Markdown formatting errors. [[More info](http://remark.js.org/)]
-- [`.scss-lint.yml`](https://github.com/ericwbailey/boilerplate/blob/master/.scss-lint.yml) Provides warnings for common Sass errors. [[More info](https://github.com/brigade/scss-lint)]
+- [`.csslintrc`](https://github.com/ericwbailey/boilerplate/blob/master/.csslintrc): Provides warnings for common CSS errors. Ideally you won't have to be editing CSS, but if you do, this will help. [[More info](https://github.com/CSSLint/csslint)]
+- [`.editorconfig`](https://github.com/ericwbailey/boilerplate/blob/master/.editorconfig): Helps to define a consistent coding style between different developers and code editors. [[More info](http://editorconfig.org/)]
+- [`.htmlhintrc`](https://github.com/ericwbailey/boilerplate/blob/master/.htmlhintrc): Provides warnings for common HTML errors. [[More info](http://htmlhint.com/)]
+- [`.jshintrc`](https://github.com/ericwbailey/boilerplate/blob/master/.jshintrc): Provides warnings for common JavaScript errors. [[More info](http://jshint.com/about/)]
+- [`.proselintrc`](https://github.com/ericwbailey/boilerplate/blob/master/.proselintrc): Provides warnings for common writing errors. [[More info](http://proselint.com/)]
+- [`.remarkrc`](https://github.com/ericwbailey/boilerplate/blob/master/.remarkrc): Provides warnings for common Markdown formatting errors. [[More info](http://remark.js.org/)]
+- [`.scss-lint.yml`](https://github.com/ericwbailey/boilerplate/blob/master/.scss-lint.yml): Provides warnings for common Sass errors. [[More info](https://github.com/brigade/scss-lint)]
 
 ### Git/GitHub
-- [`CHANGELOG.md`](https://github.com/ericwbailey/boilerplate/blob/master/CHANGELOG.md) A curated, chronologically ordered list of notable changes for each version of a project. [[More info](http://keepachangelog.com/)]
-- [`CONTRIBUTING.md`](https://github.com/ericwbailey/boilerplate/blob/master/CONTRIBUTING.md) Provides instructions on how to help out with the project. [[More info](https://github.com/blog/1184-contributing-guidelines)]
-- [`.gitignore`](https://github.com/ericwbailey/boilerplate/blob/master/.gitignore) Tells Git which files and directories to leave out of source control. [[More info](https://help.github.com/articles/ignoring-files/)]
-- [`labels.json`](https://github.com/ericwbailey/boilerplate/blob/master/labels.json) Uses [git-labelmaker](https://github.com/himynameisdave/git-labelmaker) to create standardized Github labels for Issues and Pull Requests. [[More info](https://medium.com/@dave_lunny/sane-github-labels-c5d2e6004b63#.1apdqkxpc)]
-- [`LICENSE`](https://github.com/ericwbailey/boilerplate/blob/master/LICENSE) Provides full legal disclosure for the project. [[More info](http://choosealicense.com/)]
+- [`CHANGELOG.md`](https://github.com/ericwbailey/boilerplate/blob/master/CHANGELOG.md): A curated, chronologically ordered list of notable changes for each version of a project. [[More info](http://keepachangelog.com/)]
+- [`CONTRIBUTING.md`](https://github.com/ericwbailey/boilerplate/blob/master/CONTRIBUTING.md): Provides instructions on how to help out with the project. [[More info](https://github.com/blog/1184-contributing-guidelines)]
+- [`.gitignore`](https://github.com/ericwbailey/boilerplate/blob/master/.gitignore): Tells Git which files and directories to leave out of source control. [[More info](https://help.github.com/articles/ignoring-files/)]
+- [`labels.json`](https://github.com/ericwbailey/boilerplate/blob/master/labels.json): Uses [git-labelmaker](https://github.com/himynameisdave/git-labelmaker) to create standardized Github labels for Issues and Pull Requests. [[More info](https://medium.com/@dave_lunny/sane-github-labels-c5d2e6004b63#.1apdqkxpc)]
+- [`LICENSE`](https://github.com/ericwbailey/boilerplate/blob/master/LICENSE): Provides full legal disclosure for the project. [[More info](http://choosealicense.com/)]
 
 ### App/Website
-- [`CNAME`](https://github.com/ericwbailey/boilerplate/blob/master/CNAME) Used to associate [Github Pages](https://pages.github.com/) with the domain you have registered. [[More info](https://help.github.com/articles/setting-up-your-pages-site-repository/)]
-- [`.nvmrc`](https://github.com/ericwbailey/boilerplate/blob/master/.nvmrc) Specifies which version of [Node](https://nodejs.org/en/) the project uses, for use with the automatic Node version manager program nvm. [[More info](https://github.com/creationix/nvm)]
-- [`package.json`](https://github.com/ericwbailey/boilerplate/blob/master/package.json) Contains project metadata used to give information to [npm](https://www.npmjs.com/) that allows it to identify the project as well as handle the project's dependencies. [[More info](https://docs.npmjs.com/files/package.json)]
-- [`.ruby-version`](https://github.com/ericwbailey/boilerplate/blob/master/.ruby-version) Specifies which version of [Ruby](https://www.ruby-lang.org/en/) the project uses, for use with the automatic Ruby version manager program rbenv. [[More info](https://github.com/rbenv/rbenv)]
+- [`CNAME`](https://github.com/ericwbailey/boilerplate/blob/master/CNAME): Used to associate [Github Pages](https://pages.github.com/) with the domain you have registered. [[More info](https://help.github.com/articles/setting-up-your-pages-site-repository/)]
+- [`.nvmrc`](https://github.com/ericwbailey/boilerplate/blob/master/.nvmrc): Specifies which version of [Node](https://nodejs.org/en/) the project uses, for use with the automatic Node version manager program nvm. [[More info](https://github.com/creationix/nvm)]
+- [`package.json`](https://github.com/ericwbailey/boilerplate/blob/master/package.json): Contains project metadata used to give information to [npm](https://www.npmjs.com/) that allows it to identify the project as well as handle the project's dependencies. [[More info](https://docs.npmjs.com/files/package.json)]
+- [`.ruby-version`](https://github.com/ericwbailey/boilerplate/blob/master/.ruby-version): Specifies which version of [Ruby](https://www.ruby-lang.org/en/) the project uses, for use with the automatic Ruby version manager program rbenv. [[More info](https://github.com/rbenv/rbenv)]
 
 
 ### Generated Files
 
 Files created from different processes and scripts that aren't included in the initial repo.
 
-- `dist/` This directory is where the stitched together files making up the production site are generated. **Do not** make modifications to this directory, as they will be overwritten
-- `node_modules/` Directory containing various dependencies used by Node/NPM for assorted tasks [[More info](https://nodejs.org/docs/v0.4.1/api/modules.html#modules)]
-- `npm-debug.log` A record of errors when trying to work with [NPM](https://www.npmjs.com/). Useful for [submitting bug reports](https://github.com/ericwbailey/boilerplate/blob/master/CONTRIBUTING.md#submitting-bug-reports).
-- `.sass-cache/` Directory containing a temporary cache used by Sass to make compiling faster [[More info](http://stackoverflow.com/questions/14934800/why-does-sass-cache-folder-get-created)]
+- `dist/`: This directory is where the stitched together files making up the production site are generated. **Do not** make modifications to this directory, as they will be overwritten
+- `node_modules/`: Directory containing various dependencies used by Node/NPM for assorted tasks [[More info](https://nodejs.org/docs/v0.4.1/api/modules.html#modules)]
+- `npm-debug.log`: A record of errors when trying to work with [NPM](https://www.npmjs.com/). Useful for [submitting bug reports](https://github.com/ericwbailey/boilerplate/blob/master/CONTRIBUTING.md#submitting-bug-reports).
+- `.sass-cache/`: Directory containing a temporary cache used by Sass to make compiling faster [[More info](http://stackoverflow.com/questions/14934800/why-does-sass-cache-folder-get-created)]
 
 
 ## `src/`
