@@ -13,6 +13,7 @@ Files contained in the [top-level directory](https://github.com/ericwbailey/boil
 - [`.proselintrc`](https://github.com/ericwbailey/boilerplate/blob/master/.proselintrc): Provides warnings for common writing errors. [[More info](http://proselint.com/)]
 - [`.remarkrc`](https://github.com/ericwbailey/boilerplate/blob/master/.remarkrc): Provides warnings for common Markdown formatting errors. [[More info](http://remark.js.org/)]
 - [`.scss-lint.yml`](https://github.com/ericwbailey/boilerplate/blob/master/.scss-lint.yml): Provides warnings for common Sass errors. [[More info](https://github.com/brigade/scss-lint)]
+- [`.stylelintrc`](https://github.com/ericwbailey/boilerplate/blob/master/.stylelintrc): Provides warnings for common CSS and CSS-like stylesheets. [[More info](http://stylelint.io/)]
 
 ### Git/GitHub
 - [`CHANGELOG.md`](https://github.com/ericwbailey/boilerplate/blob/master/CHANGELOG.md): A curated, chronologically ordered list of notable changes for each version of a project. [[More info](http://keepachangelog.com/)]
