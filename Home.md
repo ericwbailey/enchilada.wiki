@@ -1,6 +1,8 @@
 ## Table of Contents
 
 1. [First Time Setup](https://github.com/ericwbailey/boilerplate/wiki/First-Time-Setup)
+    1. [Assumptions](https://github.com/ericwbailey/boilerplate/wiki/First-Time-Setup#assumptions)
+    - [Scaffolding](https://github.com/ericwbailey/boilerplate/wiki/First-Time-Setup#scaffolding)
 - [Global Project Variables](https://github.com/ericwbailey/boilerplate/wiki/Global-Project-Variables)
     1. [Project](https://github.com/ericwbailey/boilerplate/wiki/Global-Project-Variables#project)
     - [GitHub](https://github.com/ericwbailey/boilerplate/wiki/Global-Project-Variables#github)
