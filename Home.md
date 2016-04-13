@@ -27,4 +27,5 @@ Additionally, familiarity with the following techniques will be helpful:
 - [Explanation of Files](https://github.com/ericwbailey/boilerplate/wiki/Explanation-of-Files)
     1. [Project Root](https://github.com/ericwbailey/boilerplate/wiki/Explanation-of-Files#project-root)
     - [src/](https://github.com/ericwbailey/boilerplate/wiki/Explanation-of-Files#src)
+    - [Generated Files](https://github.com/ericwbailey/boilerplate/wiki/Explanation-of-Files#Generated-Files)
 - [Command Line Tasks](https://github.com/ericwbailey/boilerplate/wiki/Command-Line-Tasks)
