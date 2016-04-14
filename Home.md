@@ -1,3 +1,5 @@
+# Home
+
 ## Table of Contents
 
 1. [First Time Setup](https://github.com/ericwbailey/boilerplate/wiki/First-Time-Setup)
@@ -10,6 +12,10 @@
     - [Windows Pinned Site Jump List Tasks](https://github.com/ericwbailey/boilerplate/wiki/Global-Project-Variables#windows-pinned-site-jump-list-tasks)
     - [Apps](https://github.com/ericwbailey/boilerplate/wiki/Global-Project-Variables#apps)
     - [Analytics](https://github.com/ericwbailey/boilerplate/wiki/Global-Project-Variables#analytics)
+- [Explanation of Branches](https://github.com/ericwbailey/boilerplate/wiki/Explanation-of-Branhes)
+    1. [master](https://github.com/ericwbailey/boilerplate/wiki/Explanation-of-Branches#master)
+    - [buildfiles](https://github.com/ericwbailey/boilerplate/wiki/Explanation-of-Branches#buildfiles)
+    - [wiki](https://github.com/ericwbailey/boilerplate/wiki/Explanation-of-Branches#wiki)
 - [Explanation of Files](https://github.com/ericwbailey/boilerplate/wiki/Explanation-of-Files)
     1. [Project Root](https://github.com/ericwbailey/boilerplate/wiki/Explanation-of-Files#project-root)
     - [src/](https://github.com/ericwbailey/boilerplate/wiki/Explanation-of-Files#generated-files)
