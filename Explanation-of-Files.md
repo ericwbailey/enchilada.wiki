@@ -8,6 +8,7 @@ Files contained in the [top-level directory](https://github.com/ericwbailey/boil
 
 - [`.csslintrc`](https://github.com/ericwbailey/boilerplate/blob/master/.csslintrc): Provides warnings for common CSS errors. Ideally you won't have to be editing CSS, but if you do, this will help. [[More info](https://github.com/CSSLint/csslint)]
 - [`.editorconfig`](https://github.com/ericwbailey/boilerplate/blob/master/.editorconfig): Helps to define a consistent coding style between different developers and code editors. [[More info](http://editorconfig.org/)]
+- `.gitkeep`: These files are used to ensure empty directories are included in version control. They may be deleted when you clone the project, but should not affect the project's normal operation. [[More info](http://stackoverflow.com/questions/7229885/what-are-the-differences-between-gitignore-and-gitkeep)]
 - [`.htmlhintrc`](https://github.com/ericwbailey/boilerplate/blob/master/.htmlhintrc): Provides warnings for common HTML errors. [[More info](http://htmlhint.com/)]
 - [`.jshintrc`](https://github.com/ericwbailey/boilerplate/blob/master/.jshintrc): Provides warnings for common JavaScript errors. [[More info](http://jshint.com/about/)]
 - [`.proselintrc`](https://github.com/ericwbailey/boilerplate/blob/master/.proselintrc): Provides warnings for common writing errors. [[More info](http://proselint.com/)]
