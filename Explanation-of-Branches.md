@@ -1,5 +1,3 @@
-# Explanation of Branches
-
 Information about the function of various project [branches](https://github.com/ericwbailey/boilerplate/branches). For more information about how to use branching in Git, please [refer to this guide](https://www.atlassian.com/git/tutorials/using-branches).
 
 ## [master](https://github.com/ericwbailey/boilerplate/tree/master)
