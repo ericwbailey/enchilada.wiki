@@ -8,7 +8,6 @@ Files contained in the [top-level directory](https://github.com/ericwbailey/boil
 
 - [`.csslintrc`](https://github.com/ericwbailey/boilerplate/blob/master/.csslintrc): Provides warnings for common CSS errors. Ideally you won't have to be editing CSS, but if you do, this will help. [[More info](https://github.com/CSSLint/csslint)]
 - [`.editorconfig`](https://github.com/ericwbailey/boilerplate/blob/master/.editorconfig): Helps to define a consistent coding style between different developers and code editors. [[More info](http://editorconfig.org/)]
-- `.gitkeep`: These files are used to ensure empty directories are included in version control. They may be deleted when you clone the project, but should not affect the project's normal operation. [[More info](http://stackoverflow.com/questions/7229885/what-are-the-differences-between-gitignore-and-gitkeep)]
 - [`.htmlhintrc`](https://github.com/ericwbailey/boilerplate/blob/master/.htmlhintrc): Provides warnings for common HTML errors. [[More info](http://htmlhint.com/)]
 - [`.jshintrc`](https://github.com/ericwbailey/boilerplate/blob/master/.jshintrc): Provides warnings for common JavaScript errors. [[More info](http://jshint.com/about/)]
 - [`.proselintrc`](https://github.com/ericwbailey/boilerplate/blob/master/.proselintrc): Provides warnings for common writing errors. [[More info](http://proselint.com/)]
@@ -21,6 +20,7 @@ Files contained in the [top-level directory](https://github.com/ericwbailey/boil
 - [`CHANGELOG.md`](https://github.com/ericwbailey/boilerplate/blob/master/CHANGELOG.md): A curated, chronologically ordered list of notable changes for each version of a project. [[More info](http://keepachangelog.com/)]
 - [`CONTRIBUTING.md`](https://github.com/ericwbailey/boilerplate/blob/master/CONTRIBUTING.md): Provides instructions on how to help out with the project. [[More info](https://github.com/blog/1184-contributing-guidelines)]
 - [`.gitignore`](https://github.com/ericwbailey/boilerplate/blob/master/.gitignore): Tells Git which files and directories to leave out of source control. [[More info](https://help.github.com/articles/ignoring-files/)]
+- `.gitkeep`: These files are used to ensure empty directories are included in version control. They may be deleted when you clone the project, but should not affect the project's normal operation. [[More info](http://stackoverflow.com/questions/7229885/what-are-the-differences-between-gitignore-and-gitkeep)]
 - [`labels.json`](https://github.com/ericwbailey/boilerplate/blob/master/labels.json): Uses [git-labelmaker](https://github.com/himynameisdave/git-labelmaker) to create standardized Github labels for Issues and Pull Requests. [[More info](https://medium.com/@dave_lunny/sane-github-labels-c5d2e6004b63#.1apdqkxpc)]
 - [`LICENSE`](https://github.com/ericwbailey/boilerplate/blob/master/LICENSE): Provides full legal disclosure for the project. [[More info](http://choosealicense.com/)]
 
