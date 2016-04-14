@@ -10,7 +10,7 @@ Contains all stable code for the project.
 
 Contains files used to generate different assets for the project (favicons, graphic assets, fonts, etc.)
 
-## [wiki](https://github.com/ericwbailey/boilerplate/tree/buildfiles)
+## [wiki](https://github.com/ericwbailey/boilerplate/tree/wiki)
 
 Contains documents used in [this repo's wiki](https://github.com/ericwbailey/boilerplate/wiki).
 
