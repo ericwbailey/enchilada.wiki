@@ -1,6 +1,4 @@
-# Global Project Variables
 Find/replace these variables to update Boilerplate to match your new project. **Note:** Some files may not validate or function until these have been updated with real content.
-
 
 ## Project
 
