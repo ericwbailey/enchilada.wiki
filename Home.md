@@ -1,5 +1,3 @@
-# Home
-
 ## Table of Contents
 
 1. [First Time Setup](https://github.com/ericwbailey/boilerplate/wiki/First-Time-Setup)
