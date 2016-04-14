@@ -1,5 +1,3 @@
-# First Time Setup
-
 ## Assumptions
 
 This repo assumes you have access and at least some working knowledge of the following technologies:
