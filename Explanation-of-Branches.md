@@ -8,10 +8,10 @@ Contains all stable code for the project.
 
 Contains files used to generate different assets for the project (favicons, graphic assets, fonts, etc.)
 
-## [wiki](https://github.com/ericwbailey/boilerplate/tree/wiki)
-
-Contains documents used in [this repo's wiki](https://github.com/ericwbailey/boilerplate/wiki).
-
 ## Feature Branches
 
 This repo uses a feature branches strategy to manage new additions to the codebase. For more information about this technique, consult [this article](https://www.atlassian.com/git/tutorials/comparing-workflows/).
+
+## Wiki
+
+This repo's wiki is managed by [a sub-repo provided by GitHub](https://help.github.com/articles/adding-and-editing-wiki-pages-locally/).
