@@ -21,8 +21,10 @@ Files contained in the [top-level directory](https://github.com/ericwbailey/boil
 - [`CONTRIBUTING.md`](https://github.com/ericwbailey/boilerplate/blob/master/CONTRIBUTING.md): Provides instructions on how to help out with the project. [[More info](https://github.com/blog/1184-contributing-guidelines)]
 - [`.gitignore`](https://github.com/ericwbailey/boilerplate/blob/master/.gitignore): Tells Git which files and directories to leave out of source control. [[More info](https://help.github.com/articles/ignoring-files/)]
 - `.gitkeep`: These files are used to ensure empty directories are included in version control. They may be deleted when you clone the project, but should not affect the project's normal operation. [[More info](http://stackoverflow.com/questions/7229885/what-are-the-differences-between-gitignore-and-gitkeep)]
+- [`ISSUE_TEMPLATE.md`](https://github.com/ericwbailey/boilerplate/blob/master/ISSUE_TEMPLATE.md): Provides a template with helpful prompts for submitting an issue. [[More info](https://help.github.com/articles/creating-an-issue-template-for-your-repository/)]
 - [`labels.json`](https://github.com/ericwbailey/boilerplate/blob/master/labels.json): Uses [git-labelmaker](https://github.com/himynameisdave/git-labelmaker) to create standardized Github labels for Issues and Pull Requests. [[More info](https://medium.com/@dave_lunny/sane-github-labels-c5d2e6004b63#.1apdqkxpc)]
 - [`LICENSE`](https://github.com/ericwbailey/boilerplate/blob/master/LICENSE): Provides full legal disclosure for the project. [[More info](http://choosealicense.com/)]
+- [`PULL_REQUEST_TEMPLATE.md`](https://github.com/ericwbailey/boilerplate/blob/master/PULL_REQUEST_TEMPLATE.md): Provides a template with helpful prompts for submitting an issue. [[More info](https://help.github.com/articles/creating-a-pull-request-template-for-your-repository/)]
 
 ### App/Website
 
