@@ -10,7 +10,7 @@
     - [Windows Pinned Site Jump List Tasks](https://github.com/ericwbailey/boilerplate/wiki/Global-Project-Variables#windows-pinned-site-jump-list-tasks)
     - [Apps](https://github.com/ericwbailey/boilerplate/wiki/Global-Project-Variables#apps)
     - [Analytics](https://github.com/ericwbailey/boilerplate/wiki/Global-Project-Variables#analytics)
-- [Explanation of Branches](https://github.com/ericwbailey/boilerplate/wiki/Explanation-of-Branhes)
+- [Explanation of Branches](https://github.com/ericwbailey/boilerplate/wiki/Explanation-of-Branches)
     1. [master](https://github.com/ericwbailey/boilerplate/wiki/Explanation-of-Branches#master)
     - [buildfiles](https://github.com/ericwbailey/boilerplate/wiki/Explanation-of-Branches#buildfiles)
     - [Feature Branches](https://github.com/ericwbailey/boilerplate/wiki/Explanation-of-Branches#feature-branches)
