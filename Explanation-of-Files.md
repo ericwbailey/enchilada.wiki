@@ -1,50 +1,50 @@
-Information about the function of various project files on the [project's master branch](https://github.com/ericwbailey/boilerplate).
+Information about the function of various project files on the [project's master branch](https://github.com/ericwbailey/enchilada).
 
 ## Project Root
 
-Files contained in the [top-level directory](https://github.com/ericwbailey/boilerplate) on the master branch:
+Files contained in the [top-level directory](https://github.com/ericwbailey/enchilada) on the master branch:
 
 ### Editing and Linting
 
-- [`.csslintrc`](https://github.com/ericwbailey/boilerplate/blob/master/.csslintrc): Provides warnings for common CSS errors. Ideally you won't have to be editing CSS, but if you do, this will help. [[More info](https://github.com/CSSLint/csslint)]
-- [`.editorconfig`](https://github.com/ericwbailey/boilerplate/blob/master/.editorconfig): Helps to define a consistent coding style between different developers and code editors. [[More info](http://editorconfig.org/)]
-- [`.htmlhintrc`](https://github.com/ericwbailey/boilerplate/blob/master/.htmlhintrc): Provides warnings for common HTML errors. [[More info](http://htmlhint.com/)]
-- [`.jshintrc`](https://github.com/ericwbailey/boilerplate/blob/master/.jshintrc): Provides warnings for common JavaScript errors. [[More info](http://jshint.com/about/)]
-- [`.proselintrc`](https://github.com/ericwbailey/boilerplate/blob/master/.proselintrc): Provides warnings for common writing errors. [[More info](http://proselint.com/)]
-- [`.remarkrc`](https://github.com/ericwbailey/boilerplate/blob/master/.remarkrc): Provides warnings for common Markdown formatting errors. [[More info](http://remark.js.org/)]
-- [`.scss-lint.yml`](https://github.com/ericwbailey/boilerplate/blob/master/.scss-lint.yml): Provides warnings for common Sass errors. [[More info](https://github.com/brigade/scss-lint)]
-- [`.stylelintrc`](https://github.com/ericwbailey/boilerplate/blob/master/.stylelintrc): Provides warnings for common CSS and CSS-like stylesheets. [[More info](http://stylelint.io/)]
+- [`.csslintrc`](https://github.com/ericwbailey/enchilada/blob/master/.csslintrc): Provides warnings for common CSS errors. Ideally you won't have to be editing CSS, but if you do, this will help. [[More info](https://github.com/CSSLint/csslint)]
+- [`.editorconfig`](https://github.com/ericwbailey/enchilada/blob/master/.editorconfig): Helps to define a consistent coding style between different developers and code editors. [[More info](http://editorconfig.org/)]
+- [`.htmlhintrc`](https://github.com/ericwbailey/enchilada/blob/master/.htmlhintrc): Provides warnings for common HTML errors. [[More info](http://htmlhint.com/)]
+- [`.jshintrc`](https://github.com/ericwbailey/enchilada/blob/master/.jshintrc): Provides warnings for common JavaScript errors. [[More info](http://jshint.com/about/)]
+- [`.proselintrc`](https://github.com/ericwbailey/enchilada/blob/master/.proselintrc): Provides warnings for common writing errors. [[More info](http://proselint.com/)]
+- [`.remarkrc`](https://github.com/ericwbailey/enchilada/blob/master/.remarkrc): Provides warnings for common Markdown formatting errors. [[More info](http://remark.js.org/)]
+- [`.scss-lint.yml`](https://github.com/ericwbailey/enchilada/blob/master/.scss-lint.yml): Provides warnings for common Sass errors. [[More info](https://github.com/brigade/scss-lint)]
+- [`.stylelintrc`](https://github.com/ericwbailey/enchilada/blob/master/.stylelintrc): Provides warnings for common CSS and CSS-like stylesheets. [[More info](http://stylelint.io/)]
 
 ### Git/GitHub
 
-- [`CHANGELOG.md`](https://github.com/ericwbailey/boilerplate/blob/master/CHANGELOG.md): A curated, chronologically ordered list of notable changes for each version of a project. [[More info](http://keepachangelog.com/)]
-- [`CONTRIBUTING.md`](https://github.com/ericwbailey/boilerplate/blob/master/CONTRIBUTING.md): Provides instructions on how to help out with the project. [[More info](https://github.com/blog/1184-contributing-guidelines)]
-- [`.gitignore`](https://github.com/ericwbailey/boilerplate/blob/master/.gitignore): Tells Git which files and directories to leave out of source control. [[More info](https://help.github.com/articles/ignoring-files/)]
+- [`CHANGELOG.md`](https://github.com/ericwbailey/enchilada/blob/master/CHANGELOG.md): A curated, chronologically ordered list of notable changes for each version of a project. [[More info](http://keepachangelog.com/)]
+- [`CONTRIBUTING.md`](https://github.com/ericwbailey/enchilada/blob/master/CONTRIBUTING.md): Provides instructions on how to help out with the project. [[More info](https://github.com/blog/1184-contributing-guidelines)]
+- [`.gitignore`](https://github.com/ericwbailey/enchilada/blob/master/.gitignore): Tells Git which files and directories to leave out of source control. [[More info](https://help.github.com/articles/ignoring-files/)]
 - `.gitkeep`: These files are used to ensure empty directories are included in version control. They may be deleted when you clone the project, but should not affect the project's normal operation. [[More info](http://stackoverflow.com/questions/7229885/what-are-the-differences-between-gitignore-and-gitkeep)]
-- [`ISSUE_TEMPLATE.md`](https://github.com/ericwbailey/boilerplate/blob/master/ISSUE_TEMPLATE.md): Provides a template with helpful prompts for submitting an issue. [[More info](https://help.github.com/articles/creating-an-issue-template-for-your-repository/)]
-- [`labels.json`](https://github.com/ericwbailey/boilerplate/blob/master/labels.json): Uses [git-labelmaker](https://github.com/himynameisdave/git-labelmaker) to create standardized Github labels for Issues and Pull Requests. [[More info](https://medium.com/@dave_lunny/sane-github-labels-c5d2e6004b63#.1apdqkxpc)]
-- [`LICENSE`](https://github.com/ericwbailey/boilerplate/blob/master/LICENSE): Provides full legal disclosure for the project. [[More info](http://choosealicense.com/)]
-- [`PULL_REQUEST_TEMPLATE.md`](https://github.com/ericwbailey/boilerplate/blob/master/PULL_REQUEST_TEMPLATE.md): Provides a template with helpful prompts for submitting an issue. [[More info](https://help.github.com/articles/creating-a-pull-request-template-for-your-repository/)]
+- [`ISSUE_TEMPLATE.md`](https://github.com/ericwbailey/enchilada/blob/master/ISSUE_TEMPLATE.md): Provides a template with helpful prompts for submitting an issue. [[More info](https://help.github.com/articles/creating-an-issue-template-for-your-repository/)]
+- [`labels.json`](https://github.com/ericwbailey/enchilada/blob/master/labels.json): Uses [git-labelmaker](https://github.com/himynameisdave/git-labelmaker) to create standardized Github labels for Issues and Pull Requests. [[More info](https://medium.com/@dave_lunny/sane-github-labels-c5d2e6004b63#.1apdqkxpc)]
+- [`LICENSE`](https://github.com/ericwbailey/enchilada/blob/master/LICENSE): Provides full legal disclosure for the project. [[More info](http://choosealicense.com/)]
+- [`PULL_REQUEST_TEMPLATE.md`](https://github.com/ericwbailey/enchilada/blob/master/PULL_REQUEST_TEMPLATE.md): Provides a template with helpful prompts for submitting an issue. [[More info](https://help.github.com/articles/creating-a-pull-request-template-for-your-repository/)]
 
 ### App/Website
 
-- [`CNAME`](https://github.com/ericwbailey/boilerplate/blob/master/CNAME): Used to associate [Github Pages](https://pages.github.com/) with the domain you have registered. [[More info](https://help.github.com/articles/setting-up-your-pages-site-repository/)]
-- [`.nvmrc`](https://github.com/ericwbailey/boilerplate/blob/master/.nvmrc): Specifies which version of [Node](https://nodejs.org/en/) the project uses, for use with the automatic Node version manager program nvm. [[More info](https://github.com/creationix/nvm)]
-- [`package.json`](https://github.com/ericwbailey/boilerplate/blob/master/package.json): Contains project metadata used to give information to [npm](https://www.npmjs.com/) that allows it to identify the project as well as handle the project's dependencies. [[More info](https://docs.npmjs.com/files/package.json)]
-- [`.ruby-version`](https://github.com/ericwbailey/boilerplate/blob/master/.ruby-version): Specifies which version of [Ruby](https://www.ruby-lang.org/en/) the project uses, for use with the automatic Ruby version manager program rbenv. [[More info](https://github.com/rbenv/rbenv)]
+- [`CNAME`](https://github.com/ericwbailey/enchilada/blob/master/CNAME): Used to associate [Github Pages](https://pages.github.com/) with the domain you have registered. [[More info](https://help.github.com/articles/setting-up-your-pages-site-repository/)]
+- [`.nvmrc`](https://github.com/ericwbailey/enchilada/blob/master/.nvmrc): Specifies which version of [Node](https://nodejs.org/en/) the project uses, for use with the automatic Node version manager program nvm. [[More info](https://github.com/creationix/nvm)]
+- [`package.json`](https://github.com/ericwbailey/enchilada/blob/master/package.json): Contains project metadata used to give information to [npm](https://www.npmjs.com/) that allows it to identify the project as well as handle the project's dependencies. [[More info](https://docs.npmjs.com/files/package.json)]
+- [`.ruby-version`](https://github.com/ericwbailey/enchilada/blob/master/.ruby-version): Specifies which version of [Ruby](https://www.ruby-lang.org/en/) the project uses, for use with the automatic Ruby version manager program rbenv. [[More info](https://github.com/rbenv/rbenv)]
 
-## [`src/`](https://github.com/ericwbailey/boilerplate/tree/master/src)
+## [`src/`](https://github.com/ericwbailey/enchilada/tree/master/src)
 
 This directory is where source files are placed and edited. Command line tasks will take these files and stitch the production site together using them, placing the output in `dist/`
 
 - [`browserconfig.xml
-`](https://github.com/ericwbailey/boilerplate/blob/master/src/crossdomain.xml): Used to control how the behavior and appearance of a pinned site on Windows. [[More info](https://msdn.microsoft.com/en-us/library/dn320426%28v=vs.85%29.aspx)]
-- [`crossdomain.xml`](https://github.com/ericwbailey/boilerplate/blob/master/src/crossdomain.xml): Used to control how information is handled between different sites. [[More info](http://www.adobe.com/devnet/adobe-media-server/articles/cross-domain-xml-for-streaming.html)]
-- [`humans.txt`](https://github.com/ericwbailey/boilerplate/blob/master/src/humans.txt): A colophon describing the team who helped make the project and what technologies they used. [[More info](http://humanstxt.org/)]
-- [`manifest.json`](https://github.com/ericwbailey/boilerplate/blob/master/src/manifest.json): A centralized location for web application metadata. Used by Android Chrome for titling and icons. [[More info](https://www.w3.org/2008/webapps/manifest/)]
-- [`robots.txt`](https://github.com/ericwbailey/boilerplate/blob/master/src/robots.txt): Instructions specifying behavior for automated scripts that that search the web. [[More info](http://www.robotstxt.org/)]
+`](https://github.com/ericwbailey/enchilada/blob/master/src/crossdomain.xml): Used to control how the behavior and appearance of a pinned site on Windows. [[More info](https://msdn.microsoft.com/en-us/library/dn320426%28v=vs.85%29.aspx)]
+- [`crossdomain.xml`](https://github.com/ericwbailey/enchilada/blob/master/src/crossdomain.xml): Used to control how information is handled between different sites. [[More info](http://www.adobe.com/devnet/adobe-media-server/articles/cross-domain-xml-for-streaming.html)]
+- [`humans.txt`](https://github.com/ericwbailey/enchilada/blob/master/src/humans.txt): A colophon describing the team who helped make the project and what technologies they used. [[More info](http://humanstxt.org/)]
+- [`manifest.json`](https://github.com/ericwbailey/enchilada/blob/master/src/manifest.json): A centralized location for web application metadata. Used by Android Chrome for titling and icons. [[More info](https://www.w3.org/2008/webapps/manifest/)]
+- [`robots.txt`](https://github.com/ericwbailey/enchilada/blob/master/src/robots.txt): Instructions specifying behavior for automated scripts that that search the web. [[More info](http://www.robotstxt.org/)]
 
-### [`static/`](https://github.com/ericwbailey/boilerplate/tree/master/src/static)
+### [`static/`](https://github.com/ericwbailey/enchilada/tree/master/src/static)
 
 This subdirectory contains files that aren't part of the regular build system, but referenced by the compiled site. They are intended to not be regularly changed. Possible example uses are for locally-hosted multimedia, favicons, and fonts.
 
@@ -55,5 +55,5 @@ Files created from different processes and scripts that aren't included in the i
 - `dist/`: This directory is where the stitched together files making up the production site are generated. **Do not** make modifications to this directory, as they will be overwritten
 - `.build/`: This directory is where the stitched together files making up the site you are currently making edits to are generated. `.build/` is a hidden directory to reinforce that completed features should be built to `dist/` and uploaded. **Do not** make modifications to this directory, as they will be overwritten
 - `node_modules/`: Directory containing various dependencies used by Node/NPM for assorted tasks [[More info](https://nodejs.org/docs/v0.4.1/api/modules.html#modules)]
-- `npm-debug.log`: A record of errors when trying to work with [NPM](https://www.npmjs.com/). Useful for [submitting bug reports](https://github.com/ericwbailey/boilerplate/blob/master/CONTRIBUTING.md#submitting-issues).
+- `npm-debug.log`: A record of errors when trying to work with [NPM](https://www.npmjs.com/). Useful for [submitting bug reports](https://github.com/ericwbailey/enchilada/blob/master/CONTRIBUTING.md#submitting-issues).
 - `.sass-cache/`: Directory containing a temporary cache used by Sass to make compiling faster [[More info](http://stackoverflow.com/questions/14934800/why-does-sass-cache-folder-get-created)]
