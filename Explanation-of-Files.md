@@ -35,7 +35,7 @@ Files contained in the [top-level directory](https://github.com/ericwbailey/ench
 
 ## [`src/`](https://github.com/ericwbailey/enchilada/tree/master/src)
 
-This directory is where source files are placed and edited. Command line tasks will take these files and stitch the production site together using them, placing the output in `dist/`
+This directory is where source files are placed and edited. Command line tasks will take these files and stitch the production site together, placing the output in `dist/`.
 
 - [`browserconfig.xml
 `](https://github.com/ericwbailey/enchilada/blob/master/src/crossdomain.xml): Used to control how the behavior and appearance of a pinned site on Windows. [[More info](https://msdn.microsoft.com/en-us/library/dn320426%28v=vs.85%29.aspx)]

@@ -41,4 +41,4 @@ Find/replace these variables to update enchilada to match your new project. **No
 
 ## Analytics
 
-- `$$googleAnalyticsID`: The project's site Google Analytics site ID (UA-XXXXX-X)
+- `$$googleAnalyticsID`: The project's site Google Analytics site ID (`UA-XXXXX-X`)
