@@ -45,23 +45,26 @@ This directory is where source files are placed and edited. Command line tasks w
 `](https://github.com/ericwbailey/enchilada/blob/master/src/crossdomain.xml): Used to control how the behavior and appearance of a pinned site on Windows. [[More info](https://msdn.microsoft.com/en-us/library/dn320426%28v=vs.85%29.aspx)]
 - [`crossdomain.xml`](https://github.com/ericwbailey/enchilada/blob/master/src/crossdomain.xml): Used to control how information is handled between different sites. [[More info](http://www.adobe.com/devnet/adobe-media-server/articles/cross-domain-xml-for-streaming.html)]
 - [`humans.txt`](https://github.com/ericwbailey/enchilada/blob/master/src/humans.txt): A colophon describing the team who helped make the project and what technologies they used. [[More info](http://humanstxt.org/)]
-- [`gulpfile.js`](https://github.com/ericwbailey/enchilada/blob/master/gulpfile.js): Used to call the Gulp tasks stored in  `tasks/`. [[More info]](https://github.com/gulpjs/gulp/blob/master/docs/README.md)
+- [`gulpfile.js`](https://github.com/ericwbailey/enchilada/blob/master/gulpfile.js): Used to call the Gulp tasks stored in  `tasks/`. [[More info](https://github.com/gulpjs/gulp/blob/master/docs/README.md)]
+- [`main.scss`](https://github.com/ericwbailey/enchilada/blob/master/src/main.scss): Loads all styling partials for the project, which are then compiled into CSS via Sass. [[More info](http://sass-lang.com/guide#topic-4)]
+    - [`_config.scss`](https://github.com/ericwbailey/enchilada/blob/master/src/_config.scss): Used to set modes and toggles in the generated stylesheet. Modes are used to audit the page's styling, while toggles control the generation of functional CSS classes. enchilada primarily relies on Sass' `@mixin` functionality to generate efficient selectors, but invoking functional classes directly in the HTML may be desirable in certain situations. [[More info](https://marcelosomers.com/writing/rationalizing-functional-css/)]
+    - [`_shame.scss`](https://github.com/ericwbailey/enchilada/blob/master/src/_shame.scss): Temporarily contains hacky, quick-fix Sass in a single location until it can be refactored at a later date. [[More info](http://csswizardry.com/2013/04/shame-css/)]
 - [`manifest.json`](https://github.com/ericwbailey/enchilada/blob/master/src/manifest.json): A centralized location for web application metadata. Used by Android Chrome for titling and icons. [[More info](https://www.w3.org/2008/webapps/manifest/)]
 - [`robots.txt`](https://github.com/ericwbailey/enchilada/blob/master/src/robots.txt): Instructions specifying behavior for automated scripts that that search the web. [[More info](http://www.robotstxt.org/)]
 
-### [`base/`](https://github.com/ericwbailey/enchilada/tree/master/src/base)
+### [`/base/`](https://github.com/ericwbailey/enchilada/tree/master/src/base)
 
 This subdirectory contains the most basic, immutable elements that make up the site. In the case of styling, it defines the look and behavior of basic HTML tags. Leverage these to create semantic, accessible objects and components. 
 
-### [`static/`](https://github.com/ericwbailey/enchilada/tree/master/src/static)
+### [`/static/`](https://github.com/ericwbailey/enchilada/tree/master/src/static)
 
 This subdirectory contains files that aren't part of the regular build system, but referenced by the compiled site. They are intended to not be regularly changed. Example uses are for locally-hosted multimedia, favicons, and fonts.
 
-### [`meta/`](https://github.com/ericwbailey/enchilada/tree/master/src/meta)
+### [`/meta/`](https://github.com/ericwbailey/enchilada/tree/master/src/meta)
 
 This subdirectory contains files that are used to help describe the site to external sources, and vice-versa. Most of this code is declared in the document header. Examples include Open Graph info, analytics, RSS, sitemaps, etc. 
 
-### [`vendor/`](https://github.com/ericwbailey/enchilada/tree/master/src/vendor)
+### [`/vendor/`](https://github.com/ericwbailey/enchilada/tree/master/src/vendor)
 
 This subdirectory contains files that are supplied via an external source that can't be loaded via NPM. For predicability's sake, strive to leave this code unaltered from it's original downloaded condition and make custom tweaks elsewhere.
 
