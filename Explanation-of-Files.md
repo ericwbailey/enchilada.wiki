@@ -33,27 +33,44 @@ Files contained in the [top-level directory](https://github.com/ericwbailey/ench
 - [`package.json`](https://github.com/ericwbailey/enchilada/blob/master/package.json): Contains project metadata used to give information to [npm](https://www.npmjs.com/) that allows it to identify the project as well as handle the project's dependencies. [[More info](https://docs.npmjs.com/files/package.json)]
 - [`.ruby-version`](https://github.com/ericwbailey/enchilada/blob/master/.ruby-version): Specifies which version of [Ruby](https://www.ruby-lang.org/en/) the project uses, for use with the automatic Ruby version manager program rbenv. [[More info](https://github.com/rbenv/rbenv)]
 
+## [`tasks/`](https://github.com/ericwbailey/enchilada/tree/master/tasks)
+
+This directory is where the various command line tasks are stored. enchilada uses [Gulp](http://gulpjs.com/) to perform these tasks. For a comprehensive list of these tasks and what they do, see [Command Line Tasks](https://github.com/ericwbailey/enchilada/wiki/Command-Line-Tasks).
+
 ## [`src/`](https://github.com/ericwbailey/enchilada/tree/master/src)
 
-This directory is where source files are placed and edited. Command line tasks will take these files and stitch the production site together, placing the output in `dist/`.
+This directory is where source files are placed and edited. Command line tasks will take these files and stitch the production site together, placing the output in `docs/`.
 
 - [`browserconfig.xml
 `](https://github.com/ericwbailey/enchilada/blob/master/src/crossdomain.xml): Used to control how the behavior and appearance of a pinned site on Windows. [[More info](https://msdn.microsoft.com/en-us/library/dn320426%28v=vs.85%29.aspx)]
 - [`crossdomain.xml`](https://github.com/ericwbailey/enchilada/blob/master/src/crossdomain.xml): Used to control how information is handled between different sites. [[More info](http://www.adobe.com/devnet/adobe-media-server/articles/cross-domain-xml-for-streaming.html)]
 - [`humans.txt`](https://github.com/ericwbailey/enchilada/blob/master/src/humans.txt): A colophon describing the team who helped make the project and what technologies they used. [[More info](http://humanstxt.org/)]
+- [`gulpfile.js`](https://github.com/ericwbailey/enchilada/blob/master/gulpfile.js): Used to call the Gulp tasks stored in  `tasks/`. [[More info]](https://github.com/gulpjs/gulp/blob/master/docs/README.md)
 - [`manifest.json`](https://github.com/ericwbailey/enchilada/blob/master/src/manifest.json): A centralized location for web application metadata. Used by Android Chrome for titling and icons. [[More info](https://www.w3.org/2008/webapps/manifest/)]
 - [`robots.txt`](https://github.com/ericwbailey/enchilada/blob/master/src/robots.txt): Instructions specifying behavior for automated scripts that that search the web. [[More info](http://www.robotstxt.org/)]
 
+### [`base/`](https://github.com/ericwbailey/enchilada/tree/master/src/base)
+
+This subdirectory contains the most basic, immutable elements that make up the site. In the case of styling, it defines the look and behavior of basic HTML tags. Leverage these to create semantic, accessible objects and components. 
+
 ### [`static/`](https://github.com/ericwbailey/enchilada/tree/master/src/static)
 
-This subdirectory contains files that aren't part of the regular build system, but referenced by the compiled site. They are intended to not be regularly changed. Possible example uses are for locally-hosted multimedia, favicons, and fonts.
+This subdirectory contains files that aren't part of the regular build system, but referenced by the compiled site. They are intended to not be regularly changed. Example uses are for locally-hosted multimedia, favicons, and fonts.
+
+### [`meta/`](https://github.com/ericwbailey/enchilada/tree/master/src/meta)
+
+This subdirectory contains files that are used to help describe the site to external sources, and vice-versa. Most of this code is declared in the document header. Examples include Open Graph info, analytics, RSS, sitemaps, etc. 
+
+### [`vendor/`](https://github.com/ericwbailey/enchilada/tree/master/src/vendor)
+
+This subdirectory contains files that are supplied via an external source that can't be loaded via NPM. For predicability's sake, strive to leave this code unaltered from it's original downloaded condition and make custom tweaks elsewhere.
 
 ## Generated Files
 
 Files created from different processes and scripts that aren't included in the initial repo.
 
-- `dist/`: This directory is where the stitched together files making up the production site are generated. **Do not** make modifications to this directory, as they will be overwritten
-- `.build/`: This directory is where the stitched together files making up the site you are currently making edits to are generated. `.build/` is a hidden directory to reinforce that completed features should be built to `dist/` and uploaded. **Do not** make modifications to this directory, as they will be overwritten
+- `docs/`: This directory is where the stitched together files making up the production site are generated. **Do not** make modifications to this directory, as they will be overwritten
+- `.build/`: This directory is where the stitched together files making up the site you are currently making edits to are generated. `.build/` is a hidden directory to reinforce that completed features should be built to `docs/` and uploaded. **Do not** make modifications to this directory, as they will be overwritten
 - `node_modules/`: Directory containing various dependencies used by Node/NPM for assorted tasks [[More info](https://nodejs.org/docs/v0.4.1/api/modules.html#modules)]
 - `npm-debug.log`: A record of errors when trying to work with [NPM](https://www.npmjs.com/). Useful for [submitting bug reports](https://github.com/ericwbailey/enchilada/blob/master/CONTRIBUTING.md#submitting-issues).
 - `.sass-cache/`: Directory containing a temporary cache used by Sass to make compiling faster [[More info](http://stackoverflow.com/questions/14934800/why-does-sass-cache-folder-get-created)]
