@@ -26,4 +26,5 @@ Follow these steps to prepare you project:
 - Run [`git-labelmaker`](https://github.com/himynameisdave/git-labelmaker), and remember to delete the default GitHub labels
 - Review and update [`README.md`](https://github.com/ericwbailey/enchilada/blob/master/README.md)
 - Review and update [`package.json`](https://github.com/ericwbailey/enchilada/blob/master/package.json)
+- Search the code for `REVIEW:` to check for things you might want to tweak
 - Run `gulp` from the command line. This will build the project and open it in your default browser
