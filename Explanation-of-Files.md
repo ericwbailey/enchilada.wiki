@@ -78,3 +78,11 @@ Files created from different processes and scripts that aren't included in the i
 - `node_modules/`: Directory containing various dependencies used by Node/NPM for assorted tasks [[More info](https://nodejs.org/docs/v0.4.1/api/modules.html#modules)]
 - `npm-debug.log`: A record of errors when trying to work with [NPM](https://www.npmjs.com/). Useful for [submitting bug reports](https://github.com/ericwbailey/enchilada/blob/master/CONTRIBUTING.md#submitting-issues).
 - `.sass-cache/`: Directory containing a temporary cache used by Sass to make compiling faster [[More info](http://stackoverflow.com/questions/14934800/why-does-sass-cache-folder-get-created)]
+
+### `documentation/`
+
+This directory contains the output for the different self-documenting systems enchilada employs. Documentation is generated on deploy, or via a Gulp task.
+
+#### `/styles/`
+
+Documentation for the different pieces of Sass logic used to control the site's presentation. Uses SassDoc [[More info]](http://sassdoc.com/)
