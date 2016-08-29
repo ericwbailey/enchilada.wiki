@@ -85,4 +85,4 @@ This directory contains the output for the different self-documenting systems en
 
 #### `/styles/`
 
-Documentation for the different pieces of Sass logic used to control the site's presentation. Uses SassDoc [[More info]](http://sassdoc.com/)
+Documentation for the different pieces of Sass logic used to control the site's presentation. Uses SassDoc [[More info](http://sassdoc.com/)]
