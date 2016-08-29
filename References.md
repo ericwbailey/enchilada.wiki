@@ -7,6 +7,7 @@ These links help with understanding enchilada's general approach:
 - [BEMIT: Taking the BEM Naming Convention a Step Further](http://csswizardry.com/2015/08/bemit-taking-the-bem-naming-convention-a-step-further/)
 - [Edit SCSS directly from your browser? Yes, you can do that!](http://grantstaublin.com/articles/using-css-source-maps)
 - [Enduring CSS: writing style sheets for rapidly changing, long-lived projects: Project Organisation](https://benfrain.com/enduring-css-writing-style-sheets-rapidly-changing-long-lived-projects/#h-H1_10)
+- [How Our CSS Framework Helps Enforce Accessibility](http://www.ebaytechblog.com/2015/11/04/how-our-css-framework-helps-enforce-accessibility/)
 - [Mixins Better for Performance](http://csswizardry.com/2016/02/mixins-better-for-performance/)
 - [The ten commandments of sane style sheets](https://benfrain.com/the-ten-commandments-of-sane-style-sheets/)
 - [Scaling CSS Components with BEM, REMs, & EMs](https://www.lullabot.com/articles/scaling-css-components-with-bem-rems-ems)
@@ -23,5 +24,7 @@ These links help with understanding enchilada's general approach:
     - How often?
     - For whom?
     - What next?
+- [Crafting a Design Persona](http://alistapart.com/article/crafting-a-design-persona)
 - [Is this my interface or yours?
 A piece about perspective](https://medium.com/@jsaito/is-this-my-interface-or-yours-b09a7a795256#.e7xi6dk9a)
+- [Making a case for letter case](https://medium.com/@jsaito/making-a-case-for-letter-case-19d09f653c98#.ulgdkux46)
