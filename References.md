@@ -24,6 +24,8 @@ These links help with understanding enchilada's general approach:
     - How often?
     - For whom?
     - What next?
+
+- [18F Content Guide](https://pages.18f.gov/content-guide/)
 - [Crafting a Design Persona](http://alistapart.com/article/crafting-a-design-persona)
 - [Is this my interface or yours?
 A piece about perspective](https://medium.com/@jsaito/is-this-my-interface-or-yours-b09a7a795256#.e7xi6dk9a)
