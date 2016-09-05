@@ -24,6 +24,6 @@
         - [/vendor/](https://github.com/ericwbailey/enchilada/wiki/Explanation-of-Files#vendor)
     - [Generated Files](https://github.com/ericwbailey/enchilada/wiki/Explanation-of-Files#Generated-Files)
 - [Command Line Tasks](https://github.com/ericwbailey/enchilada/wiki/Command-Line-Tasks)
-- [Vendor Libraries](https://github.com/ericwbailey/enchilada/wiki/Vendor-Libraries)
+- [Vendor Libraries and Services](https://github.com/ericwbailey/enchilada/wiki/Vendor-Libraries-and-Services)
 - [References](https://github.com/ericwbailey/enchilada/wiki/References)
     1. [CSS/Sass](https://github.com/ericwbailey/enchilada/wiki/References#csssass)
