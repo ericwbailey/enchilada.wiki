@@ -4,6 +4,8 @@ enchilada uses the following vendor-provided libraries:
 
 ## CSS/Sass
 
+- [AcceCSS](https://lukyvj.github.io/accecss/): A Sass Mixin
+That debugs & checks the accessibility of your designs
 - [DiagnostiCSS](http://diagnosticss.github.io/): Visually detect any potentially invalid or inaccessible HTML markup
 - [ezekg/sass-prof
 ](https://github.com/ezekg/sass-prof): A code profiler for Sass. For each @function, `@mixin`, `@include` and `$variable`, Sass Prof will show its execution time, which file called it and what arguments were given when it was called. Currently, `@extend` is not supported but it is a planned feature.
