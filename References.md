@@ -2,6 +2,9 @@
 
 These links help with understanding enchilada's general approach:
 
+## General
+- [Web Developer Checklist](http://webdevchecklist.com/)
+
 ## CSS/Sass
 
 - [BEMIT: Taking the BEM Naming Convention a Step Further](http://csswizardry.com/2015/08/bemit-taking-the-bem-naming-convention-a-step-further/)
