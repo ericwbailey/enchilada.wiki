@@ -31,4 +31,4 @@ Follow these steps to prepare you project:
 
 ## Flow
 
-[[images/process-flow.png]]
+[[process-flow.png]]
