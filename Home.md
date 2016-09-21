@@ -28,4 +28,6 @@
     1. [CSS/Sass](https://github.com/ericwbailey/enchilada/wiki/Vendor-Libraries-and-Services#csssass)
     - [Git/GitHub](https://github.com/ericwbailey/enchilada/wiki/Vendor-Libraries-and-Services#gitgithub)
 - [References](https://github.com/ericwbailey/enchilada/wiki/References)
-    1. [CSS/Sass](https://github.com/ericwbailey/enchilada/wiki/References#csssass)
+    1. [General](https://github.com/ericwbailey/enchilada/wiki/References#general)
+    - [Copywriting](https://github.com/ericwbailey/enchilada/wiki/References#copywriting)
+    - [CSS/Sass](https://github.com/ericwbailey/enchilada/wiki/References#csssass)
