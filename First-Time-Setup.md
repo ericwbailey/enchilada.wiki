@@ -31,4 +31,6 @@ Follow these steps to prepare you project:
 
 ## Flow
 
+This is the overall approach for how to work with the repo. See [Command Line Tasks](https://github.com/ericwbailey/enchilada/wiki/Command-Line-Tasks) and [Explanation of Branches](https://github.com/ericwbailey/enchilada/wiki/Explanation-of-Branches) for more detail.
+
 [[process-flow.png]]
