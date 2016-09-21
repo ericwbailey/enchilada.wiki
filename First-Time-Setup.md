@@ -28,3 +28,7 @@ Follow these steps to prepare you project:
 - Review and update [`package.json`](https://github.com/ericwbailey/enchilada/blob/master/package.json)
 - Search the code for `REVIEW:` to check for things you might want to tweak
 - Run `gulp` from the command line. This will build the project and open it in your default browser
+
+## Flow
+
+[[images/process-flow.png]]
