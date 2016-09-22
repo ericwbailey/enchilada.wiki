@@ -1,6 +1,5 @@
 These are the different commands available to you to perform project-related tasks:
 
-
 ## NPM
 
 - `npm run clean`: Removes everything in the `docs/` directory
@@ -12,4 +11,8 @@ These are the different commands available to you to perform project-related tas
 ### A note about caret ranges
 If there is a caret flag (`^`) before the version number on a package, NPM will never install a version of that package that is higher than the first non-zero number. So for example, `^0.2.3` will allow installs of at least `0.2.3`, but not `0.3.0`.
 
-http://semver.org/
+## Gulp
+
+- `gulp`:
+- `gulp clean`:
+

@@ -1,11 +1,21 @@
+# References and Jargon 
+
+These links and terms help with understanding enchilada's general approach:
+
+## Jargon
+
+- **Base:** The "core", immutable aspects of the project. Used to set defaults and fallbacks.
+- **Element:** Elements are the smallest pieces used to construct the larger parts of the interface. Typically assigned to HTML tags.
+- **Component:**
+- **Object:**
+- **Layout:**
+
 ## References
 
-These links help with understanding enchilada's general approach:
-
-## General
+### General
 - [Web Developer Checklist](http://webdevchecklist.com/)
 
-## Copywriting
+### Copywriting
 
 - Ask yourself this when crafting content:
     - What?
@@ -24,7 +34,7 @@ These links help with understanding enchilada's general approach:
 A piece about perspective](https://medium.com/@jsaito/is-this-my-interface-or-yours-b09a7a795256#.e7xi6dk9a)
 - [Making a case for letter case](https://medium.com/@jsaito/making-a-case-for-letter-case-19d09f653c98#.ulgdkux46)
 
-## CSS/Sass
+### CSS/Sass
 
 - [BEMIT: Taking the BEM Naming Convention a Step Further](http://csswizardry.com/2015/08/bemit-taking-the-bem-naming-convention-a-step-further/)
 - [Edit SCSS directly from your browser? Yes, you can do that!](http://grantstaublin.com/articles/using-css-source-maps)

@@ -33,7 +33,6 @@ Files contained in the [top-level directory](https://github.com/ericwbailey/ench
 - [`CNAME`](https://github.com/ericwbailey/enchilada/blob/master/CNAME): Used to associate [Github Pages](https://pages.github.com/) with the domain you have registered. [[More info](https://help.github.com/articles/setting-up-your-pages-site-repository/)]
 - [`.nvmrc`](https://github.com/ericwbailey/enchilada/blob/master/.nvmrc): Specifies which version of [Node](https://nodejs.org/en/) the project uses, for use with the automatic Node version manager program nvm. [[More info](https://github.com/creationix/nvm)]
 - [`package.json`](https://github.com/ericwbailey/enchilada/blob/master/package.json): Contains project metadata used to give information to [npm](https://www.npmjs.com/) that allows it to identify the project as well as handle the project's dependencies. [[More info](https://docs.npmjs.com/files/package.json)]
-- [`PRE-DEPLOY_CHECKLIST.md`](https://github.com/ericwbailey/enchilada/blob/master/PRE-DEPLOY_CHECKLIST.md): A list of common gotchas to check before pushing the website live.
 - [`.ruby-version`](https://github.com/ericwbailey/enchilada/blob/master/.ruby-version): Specifies which version of [Ruby](https://www.ruby-lang.org/en/) the project uses, for use with the automatic Ruby version manager program rbenv. [[More info](https://github.com/rbenv/rbenv)]
 
 ## [`tasks/`](https://github.com/ericwbailey/enchilada/tree/master/tasks)
@@ -42,10 +41,9 @@ This directory is where the various command line tasks are stored. enchilada use
 
 ## [`src/`](https://github.com/ericwbailey/enchilada/tree/master/src)
 
-This directory is where source files are placed and edited. Command line tasks will take these files and stitch the production site together, placing the output in `docs/`.
+This directory is where source files are placed and edited. Command line tasks will take these files and stitch the production site together.
 
-- [`browserconfig.xml
-`](https://github.com/ericwbailey/enchilada/blob/master/src/crossdomain.xml): Used to control how the behavior and appearance of a pinned site on Windows. [[More info](https://msdn.microsoft.com/en-us/library/dn320426%28v=vs.85%29.aspx)]
+- [`browserconfig.xml`](https://github.com/ericwbailey/enchilada/blob/master/src/crossdomain.xml): Used to control how the behavior and appearance of a pinned site on Windows. [[More info](https://msdn.microsoft.com/en-us/library/dn320426%28v=vs.85%29.aspx)]
 - [`crossdomain.xml`](https://github.com/ericwbailey/enchilada/blob/master/src/crossdomain.xml): Used to control how information is handled between different sites. [[More info](http://www.adobe.com/devnet/adobe-media-server/articles/cross-domain-xml-for-streaming.html)]
 - [`humans.txt`](https://github.com/ericwbailey/enchilada/blob/master/src/humans.txt): A colophon describing the team who helped make the project and what technologies they used. [[More info](http://humanstxt.org/)]
 - [`gulpfile.js`](https://github.com/ericwbailey/enchilada/blob/master/gulpfile.js): Used to call the Gulp tasks stored in  `tasks/`. [[More info](https://github.com/gulpjs/gulp/blob/master/docs/README.md)]
@@ -71,12 +69,16 @@ This subdirectory contains files that are used to help describe the site to exte
 
 This subdirectory contains files that are supplied via an external source that can't be loaded via NPM. For predicability's sake, strive to leave this code unaltered from it's original downloaded condition and make custom tweaks elsewhere.
 
-## Generated Files
+## Generated Files and Directories
 
-Files created from different processes and scripts that aren't included in the initial repo.
+Files and folders created from different processes and scripts that aren't included in the initial repo.
 
+### Files
+
+### Directories
 - `docs/`: This directory is where the stitched together files making up the production site are generated. **Do not** make modifications to this directory, as they will be overwritten
 - `.build/`: This directory is where the stitched together files making up the site you are currently making edits to are generated. `.build/` is a hidden directory to reinforce that completed features should be built to `docs/` and uploaded. **Do not** make modifications to this directory, as they will be overwritten
+- `.test/`: asas
 - `node_modules/`: Directory containing various dependencies used by Node/NPM for assorted tasks [[More info](https://nodejs.org/docs/v0.4.1/api/modules.html#modules)]
 - `npm-debug.log`: A record of errors when trying to work with [NPM](https://www.npmjs.com/). Useful for [submitting bug reports](https://github.com/ericwbailey/enchilada/blob/master/CONTRIBUTING.md#submitting-issues).
 - `.sass-cache/`: Directory containing a temporary cache used by Sass to make compiling faster [[More info](http://stackoverflow.com/questions/14934800/why-does-sass-cache-folder-get-created)]
@@ -87,4 +89,4 @@ This directory contains the output for the different self-documenting systems en
 
 #### `/styles/`
 
-Documentation for the different pieces of Sass logic used to control the site's presentation. Uses SassDoc [[More info](http://sassdoc.com/)]
+Documentation for the different pieces of Sass logic used to control the site's presentation generated via SassDoc [[More info](http://sassdoc.com/)]

@@ -18,7 +18,7 @@ Additionally, familiarity with the following techniques will be helpful:
 
 Follow these steps to prepare you project:
 
-1. Clone the project to your desired location: `git clone git@github.com:ericwbailey/enchilada.git`
+1. Clone the project to your desired local location: `git clone git@github.com:ericwbailey/enchilada.git`
 - Pick a [suitable license](http://choosealicense.com/) and update it in [`LICENSE`](https://github.com/ericwbailey/enchilada/blob/master/LICENSE)
 - Find/replace all applicable [Global Project Variables](https://github.com/ericwbailey/enchilada/wiki/Global-Project-Variables)
 - Tweak [linters](https://github.com/ericwbailey/enchilada/wiki/Explanation-of-Files#editing-and-linting) as desired
@@ -27,10 +27,12 @@ Follow these steps to prepare you project:
 - Review and update [`README.md`](https://github.com/ericwbailey/enchilada/blob/master/README.md)
 - Review and update [`package.json`](https://github.com/ericwbailey/enchilada/blob/master/package.json)
 - Search the code for `REVIEW:` to check for things you might want to tweak
+- Push the code back up to your new GitHub project repo
+- Integrate services such as [Hound](http://houndci.com/) and [GitMagic](http://gitmagic.io/), if desired
 - Run `gulp` from the command line. This will build the project and open it in your default browser
 
 ## Flow
 
-This is the overall approach for how to work with the repo. See [Command Line Tasks](https://github.com/ericwbailey/enchilada/wiki/Command-Line-Tasks) and [Explanation of Branches](https://github.com/ericwbailey/enchilada/wiki/Explanation-of-Branches) for more detail.
+This is the overall approach for how to publish your work. See [Command Line Tasks](https://github.com/ericwbailey/enchilada/wiki/Command-Line-Tasks) and [Explanation of Branches](https://github.com/ericwbailey/enchilada/wiki/Explanation-of-Branches) for more detail.
 
 [[process-flow.png]]
