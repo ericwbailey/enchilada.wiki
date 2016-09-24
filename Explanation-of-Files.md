@@ -57,6 +57,44 @@ This directory is where source files are placed and edited. Command line tasks w
 - [`manifest.json`](https://github.com/ericwbailey/enchilada/blob/master/src/manifest.json): A centralized location for web application metadata. Used by Android Chrome for titling and icons. [[More info](https://www.w3.org/2008/webapps/manifest/)]
 - [`robots.txt`](https://github.com/ericwbailey/enchilada/blob/master/src/robots.txt): Instructions specifying behavior for automated scripts that that search the web. [[More info](http://www.robotstxt.org/)]
 
+#### Subdirectories
+
+##### [`/base/`](https://github.com/ericwbailey/enchilada/tree/master/src/base)
+
+This subdirectory contains the most basic, immutable elements of the site. Examples include defaults and fallbacks for things like font size, background color, vertical rhythm, etc.
+
+##### [`/elements/`](https://github.com/ericwbailey/enchilada/tree/master/src/elements)
+
+Defines the look and behavior of basic HTML tags. Leverage these to create semantic, accessible [objects and components](https://github.com/ericwbailey/enchilada/wiki/References-and-Jargon#jargon). 
+
+##### [`/components/`](https://github.com/ericwbailey/enchilada/tree/master/src/components)
+
+Contains structure, styling, and logic for site components. Components are collections of elements used to perform a single action.
+
+##### [`/layout/`](https://github.com/ericwbailey/enchilada/tree/master/src/components)
+
+Contains structure, styling, and logic for site layout. Layout is anything used to position the larger areas of the site.
+
+##### [`/objects/`](https://github.com/ericwbailey/enchilada/tree/master/src/components)
+
+Contains structure, styling, and logic for site objects. Objects are collections of multiple Components used to perform a task.
+
+##### [`/meta/`](https://github.com/ericwbailey/enchilada/tree/master/src/meta)
+
+This subdirectory contains files that are used to help describe the site to external sources, and vice-versa. Most of this code is declared in the document header. Examples include Open Graph info, analytics, RSS, sitemaps, etc. 
+
+##### [`/static/`](https://github.com/ericwbailey/enchilada/tree/master/src/static)
+
+This subdirectory contains files that aren't part of the regular build system, but referenced by the compiled site. They are intended to not be regularly changed. Example uses are for locally-hosted multimedia, favicons, and fonts.
+
+##### [`/utilities/`](https://github.com/ericwbailey/enchilada/tree/master/src/utilities)
+
+Contains all the logic used to help construct parts of the site.
+
+##### [`/vendor/`](https://github.com/ericwbailey/enchilada/tree/master/src/vendor)
+
+This subdirectory contains files that are supplied via an external source that can't be loaded via NPM. For predicability's sake, strive to leave this code unaltered from it's original downloaded condition and make custom tweaks elsewhere.
+
 ## Generated
 
 Files and folders created from different processes and scripts that aren't included in the initial repo.

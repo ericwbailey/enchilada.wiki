@@ -1,5 +1,3 @@
-# References and Jargon 
-
 These links and terms help with understanding enchilada's general approach:
 
 ## Jargon
