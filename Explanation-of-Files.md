@@ -104,16 +104,26 @@ Files and folders created from different processes and scripts that aren't inclu
 - `npm-debug.log`: A record of errors when trying to work with [NPM](https://www.npmjs.com/). Useful for [submitting bug reports](https://github.com/ericwbailey/enchilada/blob/master/CONTRIBUTING.md#submitting-issues).
 
 ### Directories
-- `docs/`: This directory is where the stitched together files making up the production site are generated. **Do not** make modifications to this directory, as they will be overwritten
-- `.build/`: This directory is where the stitched together files making up the site you are currently making edits to are generated. `.build/` is a hidden directory to reinforce that completed features should be generated in `docs/` and uploaded. **Do not** make modifications to this directory, as they will be overwritten
-- `.test/`: Like `.build/`, `.test/` is a hidden director and should not have modifications made to it. When you are happy with the state of build, generate the test site to audit it to see if everything works as a quality assurance step before deploying. The Gulp tasks will minifiy and optimize the test code.
-- `node_modules/`: Directory containing various dependencies used by Node/NPM for assorted tasks. [[More info](https://nodejs.org/docs/v0.4.1/api/modules.html#modules)]
-- `.sass-cache/`: Directory containing a temporary cache used by Sass to make compiling faster. [[More info](http://stackoverflow.com/questions/14934800/why-does-sass-cache-folder-get-created)]
 
-### `documentation/`
+#### `.build/`
+This directory is where the stitched together files making up the site you are currently making edits to are generated. `.build/` is a hidden directory to reinforce that completed features should be generated in `docs/` and uploaded. **Do not** make modifications to this directory, as they will be overwritten
+
+#### `.sass-cache/`
+Directory containing a temporary cache used by Sass to make compiling faster. [[More info](http://stackoverflow.com/questions/14934800/why-does-sass-cache-folder-get-created)]
+
+#### `.test/`
+Like `.build/`, `.test/` is a hidden director and should not have modifications made to it. When you are happy with the state of build, generate the test site to audit it to see if everything works as a quality assurance step before deploying. The Gulp tasks will minifiy and optimize the test code.
+
+#### `docs/`
+This directory is where the stitched together files making up the production site are generated. **Do not** make modifications to this directory, as they will be overwritten
+
+##### `documentation/`
 
 This directory contains the output for the different self-documenting systems enchilada employs. Documentation is generated on deploy, or via a Gulp task.
 
-#### `/styles/`
+##### `/styles/`
 
 Documentation for the different pieces of Sass logic used to control the site's presentation generated via SassDoc [[More info](http://sassdoc.com/)]
+
+#### `node_modules/`
+Directory containing various dependencies used by Node/NPM for assorted tasks. [[More info](https://nodejs.org/docs/v0.4.1/api/modules.html#modules)]

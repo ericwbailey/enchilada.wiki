@@ -1,5 +1,3 @@
-## Vendor Libraries and Services
-
 enchilada uses the following vendor-provided libraries:
 
 ## CSS/Sass
