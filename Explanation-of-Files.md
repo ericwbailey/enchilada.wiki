@@ -4,7 +4,9 @@ Information about the function of various project files on the [project's master
 
 Files contained in the [top-level directory](https://github.com/ericwbailey/enchilada) on the master branch:
 
-### Editing and Linting
+### Files
+
+#### Editing and Linting
 
 - [`.csslintrc`](https://github.com/ericwbailey/enchilada/blob/master/.csslintrc): Provides warnings for common CSS errors. Ideally you won't have to be editing CSS, but if you do, this will help. [[More info](https://github.com/CSSLint/csslint)]
 - [`.editorconfig`](https://github.com/ericwbailey/enchilada/blob/master/.editorconfig): Helps to define a consistent coding style between different developers and code editors. [[More info](http://editorconfig.org/)]
@@ -15,7 +17,7 @@ Files contained in the [top-level directory](https://github.com/ericwbailey/ench
 - [`.scss-lint.yml`](https://github.com/ericwbailey/enchilada/blob/master/.scss-lint.yml): Provides warnings for common Sass errors. [[More info](https://github.com/brigade/scss-lint)]
 - [`.stylelintrc`](https://github.com/ericwbailey/enchilada/blob/master/.stylelintrc): Provides warnings for common CSS and CSS-like stylesheets. [[More info](http://stylelint.io/)]
 
-### Git/GitHub
+#### Git/GitHub
 
 - [`CHANGELOG.md`](https://github.com/ericwbailey/enchilada/blob/master/CHANGELOG.md): A curated, chronologically ordered list of notable changes for each version of a project. [[More info](http://keepachangelog.com/)]
 - [`contributing.json`](https://github.com/ericwbailey/enchilada/blob/master/contributing.json): Specifies the rules for Commit Messages, Pull Requests, and Issues. [[More info](https://gitmagic.io/rules/)]
@@ -28,46 +30,32 @@ Files contained in the [top-level directory](https://github.com/ericwbailey/ench
 - [`LICENSE`](https://github.com/ericwbailey/enchilada/blob/master/LICENSE): Provides full legal disclosure for the project. [[More info](http://choosealicense.com/)]
 - [`PULL_REQUEST_TEMPLATE.md`](https://github.com/ericwbailey/enchilada/blob/master/PULL_REQUEST_TEMPLATE.md): Provides a template with helpful prompts for submitting an issue. [[More info](https://help.github.com/articles/creating-a-pull-request-template-for-your-repository/)]
 
-### App/Website
+#### App/Website
 
 - [`CNAME`](https://github.com/ericwbailey/enchilada/blob/master/CNAME): Used to associate [Github Pages](https://pages.github.com/) with the domain you have registered. [[More info](https://help.github.com/articles/setting-up-your-pages-site-repository/)]
 - [`.nvmrc`](https://github.com/ericwbailey/enchilada/blob/master/.nvmrc): Specifies which version of [Node](https://nodejs.org/en/) the project uses, for use with the automatic Node version manager program nvm. [[More info](https://github.com/creationix/nvm)]
+- [`gulpfile.js`](https://github.com/ericwbailey/enchilada/blob/master/gulpfile.js): Used to call the Gulp tasks stored in  `tasks/`. [[More info](https://github.com/gulpjs/gulp/blob/master/docs/README.md)]
 - [`package.json`](https://github.com/ericwbailey/enchilada/blob/master/package.json): Contains project metadata used to give information to [npm](https://www.npmjs.com/) that allows it to identify the project as well as handle the project's dependencies. [[More info](https://docs.npmjs.com/files/package.json)]
 - [`.ruby-version`](https://github.com/ericwbailey/enchilada/blob/master/.ruby-version): Specifies which version of [Ruby](https://www.ruby-lang.org/en/) the project uses, for use with the automatic Ruby version manager program rbenv. [[More info](https://github.com/rbenv/rbenv)]
 
-## [`tasks/`](https://github.com/ericwbailey/enchilada/tree/master/tasks)
+### Directories
 
-This directory is where the various command line tasks are stored. enchilada uses [Gulp](http://gulpjs.com/) to perform these tasks. For a comprehensive list of these tasks and what they do, see [Command Line Tasks](https://github.com/ericwbailey/enchilada/wiki/Command-Line-Tasks).
+#### [`tasks/`](https://github.com/ericwbailey/enchilada/tree/master/tasks)
 
-## [`src/`](https://github.com/ericwbailey/enchilada/tree/master/src)
+This directory is where the various command line tasks are stored. enchilada uses [Gulp](http://gulpjs.com/) to perform them. For a comprehensive list of these tasks and what they do, see [Command Line Tasks](https://github.com/ericwbailey/enchilada/wiki/Command-Line-Tasks).
+
+#### [`source/`](https://github.com/ericwbailey/enchilada/tree/master/source)
 
 This directory is where source files are placed and edited. Command line tasks will take these files and stitch the production site together.
 
 - [`browserconfig.xml`](https://github.com/ericwbailey/enchilada/blob/master/src/crossdomain.xml): Used to control how the behavior and appearance of a pinned site on Windows. [[More info](https://msdn.microsoft.com/en-us/library/dn320426%28v=vs.85%29.aspx)]
 - [`crossdomain.xml`](https://github.com/ericwbailey/enchilada/blob/master/src/crossdomain.xml): Used to control how information is handled between different sites. [[More info](http://www.adobe.com/devnet/adobe-media-server/articles/cross-domain-xml-for-streaming.html)]
 - [`humans.txt`](https://github.com/ericwbailey/enchilada/blob/master/src/humans.txt): A colophon describing the team who helped make the project and what technologies they used. [[More info](http://humanstxt.org/)]
-- [`gulpfile.js`](https://github.com/ericwbailey/enchilada/blob/master/gulpfile.js): Used to call the Gulp tasks stored in  `tasks/`. [[More info](https://github.com/gulpjs/gulp/blob/master/docs/README.md)]
 - [`main.scss`](https://github.com/ericwbailey/enchilada/blob/master/src/main.scss): Loads all styling partials for the project, which are then compiled into CSS via Sass. [[More info](http://sass-lang.com/guide#topic-4)]
     - [`_config.scss`](https://github.com/ericwbailey/enchilada/blob/master/src/_config.scss): Used to set modes and toggles in the generated stylesheet. Modes are used to audit the page's styling, while toggles control the generation of functional CSS classes. enchilada primarily relies on Sass' `@mixin` functionality to generate efficient selectors, but invoking functional classes directly in the HTML may be desirable in certain situations. [[More info](https://marcelosomers.com/writing/rationalizing-functional-css/)]
     - [`_shame.scss`](https://github.com/ericwbailey/enchilada/blob/master/src/_shame.scss): Temporarily contains hacky, quick-fix Sass in a single location until it can be refactored at a later date. [[More info](http://csswizardry.com/2013/04/shame-css/)]
 - [`manifest.json`](https://github.com/ericwbailey/enchilada/blob/master/src/manifest.json): A centralized location for web application metadata. Used by Android Chrome for titling and icons. [[More info](https://www.w3.org/2008/webapps/manifest/)]
 - [`robots.txt`](https://github.com/ericwbailey/enchilada/blob/master/src/robots.txt): Instructions specifying behavior for automated scripts that that search the web. [[More info](http://www.robotstxt.org/)]
-
-### [`/base/`](https://github.com/ericwbailey/enchilada/tree/master/src/base)
-
-This subdirectory contains the most basic, immutable elements that make up the site. In the case of styling, it defines the look and behavior of basic HTML tags. Leverage these to create semantic, accessible objects and components. 
-
-### [`/static/`](https://github.com/ericwbailey/enchilada/tree/master/src/static)
-
-This subdirectory contains files that aren't part of the regular build system, but referenced by the compiled site. They are intended to not be regularly changed. Example uses are for locally-hosted multimedia, favicons, and fonts.
-
-### [`/meta/`](https://github.com/ericwbailey/enchilada/tree/master/src/meta)
-
-This subdirectory contains files that are used to help describe the site to external sources, and vice-versa. Most of this code is declared in the document header. Examples include Open Graph info, analytics, RSS, sitemaps, etc. 
-
-### [`/vendor/`](https://github.com/ericwbailey/enchilada/tree/master/src/vendor)
-
-This subdirectory contains files that are supplied via an external source that can't be loaded via NPM. For predicability's sake, strive to leave this code unaltered from it's original downloaded condition and make custom tweaks elsewhere.
 
 ## Generated Files and Directories
 
@@ -77,11 +65,11 @@ Files and folders created from different processes and scripts that aren't inclu
 
 ### Directories
 - `docs/`: This directory is where the stitched together files making up the production site are generated. **Do not** make modifications to this directory, as they will be overwritten
-- `.build/`: This directory is where the stitched together files making up the site you are currently making edits to are generated. `.build/` is a hidden directory to reinforce that completed features should be built to `docs/` and uploaded. **Do not** make modifications to this directory, as they will be overwritten
-- `.test/`: asas
-- `node_modules/`: Directory containing various dependencies used by Node/NPM for assorted tasks [[More info](https://nodejs.org/docs/v0.4.1/api/modules.html#modules)]
+- `.build/`: This directory is where the stitched together files making up the site you are currently making edits to are generated. `.build/` is a hidden directory to reinforce that completed features should be generated in `docs/` and uploaded. **Do not** make modifications to this directory, as they will be overwritten
+- `.test/`: Like `.build/`, `.test/` is a hidden director and should not have modifications made to it. When you are happy with the state of build, generate the test site to audit it to see if everything works as a quality assurance step before deploying. The Gulp tasks will minifiy and optimize the test code.
+- `node_modules/`: Directory containing various dependencies used by Node/NPM for assorted tasks. [[More info](https://nodejs.org/docs/v0.4.1/api/modules.html#modules)]
 - `npm-debug.log`: A record of errors when trying to work with [NPM](https://www.npmjs.com/). Useful for [submitting bug reports](https://github.com/ericwbailey/enchilada/blob/master/CONTRIBUTING.md#submitting-issues).
-- `.sass-cache/`: Directory containing a temporary cache used by Sass to make compiling faster [[More info](http://stackoverflow.com/questions/14934800/why-does-sass-cache-folder-get-created)]
+- `.sass-cache/`: Directory containing a temporary cache used by Sass to make compiling faster. [[More info](http://stackoverflow.com/questions/14934800/why-does-sass-cache-folder-get-created)]
 
 ### `documentation/`
 

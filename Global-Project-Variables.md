@@ -1,4 +1,4 @@
-Find/replace these variables to update enchilada to match your new project. **Note:** Some files may not validate or function until these have been updated with real content.
+Find/replace these variables to update enchilada to match your new project. Kept to a find/replace action to remove the additional complexity of a scaffolding service such as [Yeoman](http://yeoman.io/). **Note:** Some files may not validate or function until these have been updated with real content.
 
 ## Project
 
