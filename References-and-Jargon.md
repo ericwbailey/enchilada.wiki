@@ -2,11 +2,26 @@ These links and terms help with understanding enchilada's general approach:
 
 ## Jargon
 
+### General
+
+- **Base:** The default, resting position or lowest hierarchical element.
+- **Resting:** The initial, default/inert state.
+- **Parent:** A collection of things.
+- **Child:** Things that are used to make up a parent.
+
+### Building
+
 1. **Base:** The basic, "core" aspects of the project. Used to set defaults and fallbacks.
 - **Element:** Elements are the smallest pieces used to construct the larger parts of the interface. Typically assigned to HTML tags (ex: a video play button).
 - **Component:** Components are collections of Elements used to perform a single action (ex: a video player bar).
 - **Object:** Objects are collections of multiple Components used to perform a task (ex: a video player).
 - **Layout:** Layout is anything used to position the larger areas of the site (ex: the wrapper for the video player area).
+
+### Deploying
+
+1. **build:** The first of three steps, used to get the site's different aspects up and running.
+- **test:** The second of three steps, used to optimize and audit what has been built, to see if it will work when made live.
+- **deploy:** The third of three steps, used to conduct any final optimizations and push the site live.
 
 ## References
 
