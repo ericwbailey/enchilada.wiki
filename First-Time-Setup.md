@@ -27,6 +27,7 @@ Follow these steps to prepare you project:
 - Review and update [`README.md`](https://github.com/ericwbailey/enchilada/blob/master/README.md)
 - Review and update [`package.json`](https://github.com/ericwbailey/enchilada/blob/master/package.json)
 - Search the code for `REVIEW:` to check for things you might want to tweak
+- Enable [publishing from GitHub Pages](https://help.github.com/articles/configuring-a-publishing-source-for-github-pages/#publishing-your-github-pages-site-from-a-docs-folder-on-your-master-branch) if you want to host on GitHub
 - Push the code back up to your new GitHub project repo
 - Integrate services such as [Hound](http://houndci.com/) and [GitMagic](http://gitmagic.io/), if desired
 - Run `gulp` from the command line. This will build the project and open it in your default browser
