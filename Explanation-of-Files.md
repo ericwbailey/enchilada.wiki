@@ -102,6 +102,7 @@ Files and folders created from different processes and scripts that aren't inclu
 ### Files
 
 - `npm-debug.log`: A record of errors when trying to work with [NPM](https://www.npmjs.com/). Useful for [submitting bug reports](https://github.com/ericwbailey/enchilada/blob/master/CONTRIBUTING.md#submitting-issues).
+- `elements/icon-sprite.svg`: A [spritesheet of all SVG icons](https://css-tricks.com/svg-sprites-use-better-icon-fonts/). To include an icon in the spritesheet, prepend `icon-` onto the SVG's filename.
 
 ### Directories
 
