@@ -29,3 +29,16 @@
 - [References and Jargon](https://github.com/ericwbailey/enchilada/wiki/References-and-Jargon)
     1. [Jargon](https://github.com/ericwbailey/enchilada/wiki/References-and-Jargon#jargon)
     - [References](https://github.com/ericwbailey/enchilada/wiki/References-and-Jargon#references)
+
+
+## Thanks
+
+Special thanks to the following for their help and tolerance for all my dumb questions:
+
+- [Daniel McLaughlin](https://github.com/danielsmc)
+- [David Putney](https://github.com/putneydm)
+- [Elaina Natario](https://github.com/enatario)
+- [Paul Demers](https://github.com/demersdesigns)
+- [Russell Goldenberg](https://github.com/russellgoldenberg)
+- [Scott Doxey](https://github.com/neogeek)
+- [Wayne Elgin](https://github.com/esjay)
