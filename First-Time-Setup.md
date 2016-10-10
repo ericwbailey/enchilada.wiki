@@ -30,6 +30,7 @@ Follow these steps to prepare you project:
 - Enable [publishing from GitHub Pages](https://help.github.com/articles/configuring-a-publishing-source-for-github-pages/#publishing-your-github-pages-site-from-a-docs-folder-on-your-master-branch) if you want to host on GitHub
 - Push the code back up to your new GitHub project repo
 - Integrate services such as [Hound](http://houndci.com/) and [GitMagic](http://gitmagic.io/), if desired
+- Run `npm install` from the command line. This will download all the required dependencies needed to run the site from [NPM](http://npmjs.com/)
 - Run `gulp` from the command line. This will build the project and open it in your default browser
 
 ## Flow
