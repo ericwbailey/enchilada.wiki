@@ -15,6 +15,10 @@ That debugs & checks the accessibility of your designs
 - [GitMagic](http://gitmagic.io/): Automatically enforces GitHub contribution guidelines
 - [Hound](https://houndci.com/): Hound comments on style violations in GitHub pull requests, allowing you and your team to better review and maintain a clean codebase.
 
+## HTML
+
+- [HTML5 Boilerplate](https://html5boilerplate.com/): HTML5 Boilerplate helps you build fast, robust, and adaptable web apps or sites. Kick-start your project with the combined knowledge and effort of 100s of developers, all in one little package.
+
 ## JavaScript
 
 - [jQuery](https://jquery.com/): jQuery is a fast, small, and feature-rich JavaScript library. It makes things like HTML document traversal and manipulation, event handling, animation, and Ajax much simpler with an easy-to-use API that works across a multitude of browsers.
