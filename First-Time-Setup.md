@@ -22,7 +22,7 @@ Follow these steps to prepare you project:
 - Pick a [suitable license](http://choosealicense.com/) and update it in [`LICENSE`](https://github.com/ericwbailey/enchilada/blob/master/LICENSE)
 - Find/replace all applicable [Global Project Variables](https://github.com/ericwbailey/enchilada/wiki/Global-Project-Variables)
 - Tweak [linters](https://github.com/ericwbailey/enchilada/wiki/Explanation-of-Files#editing-and-linting) as desired
-- Review and update the [CHANGELOG](https://github.com/ericwbailey/enchilada/blob/master/CHANGELOG.md)
+- Review and update [`CHANGELOG.md`](https://github.com/ericwbailey/enchilada/blob/master/CHANGELOG.md)
 - Review and update [`README.md`](https://github.com/ericwbailey/enchilada/blob/master/README.md)
 - Review and update [`package.json`](https://github.com/ericwbailey/enchilada/blob/master/package.json)
 - Run `npm install` from the command line. This will download all the required dependencies needed to run the site from [NPM](http://npmjs.com/)
