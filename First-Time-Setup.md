@@ -23,14 +23,14 @@ Follow these steps to prepare you project:
 - Find/replace all applicable [Global Project Variables](https://github.com/ericwbailey/enchilada/wiki/Global-Project-Variables)
 - Tweak [linters](https://github.com/ericwbailey/enchilada/wiki/Explanation-of-Files#editing-and-linting) as desired
 - Review and update the [CHANGELOG](https://github.com/ericwbailey/enchilada/blob/master/CHANGELOG.md)
-- Run [`git-labelmaker`](https://github.com/himynameisdave/git-labelmaker), and remember to delete the default GitHub labels
 - Review and update [`README.md`](https://github.com/ericwbailey/enchilada/blob/master/README.md)
 - Review and update [`package.json`](https://github.com/ericwbailey/enchilada/blob/master/package.json)
+- Run `npm install` from the command line. This will download all the required dependencies needed to run the site from [NPM](http://npmjs.com/)
+- Run [`git-labelmaker`](https://github.com/himynameisdave/git-labelmaker), and remember to delete the default GitHub labels
 - [Search the code](https://atom.io/packages/todo-show) for `REVIEW:` to check for things you might want to tweak
 - Enable [publishing from GitHub Pages](https://help.github.com/articles/configuring-a-publishing-source-for-github-pages/#publishing-your-github-pages-site-from-a-docs-folder-on-your-master-branch) if you want to host on GitHub
 - Push the code back up to your new GitHub project repo
 - Integrate services such as [Hound](http://houndci.com/) and [GitMagic](http://gitmagic.io/), if desired
-- Run `npm install` from the command line. This will download all the required dependencies needed to run the site from [NPM](http://npmjs.com/)
 - Run `gulp` from the command line. This will build the project and open it in your default browser
 
 ## Flow
