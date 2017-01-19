@@ -32,7 +32,7 @@ Files contained in the [top-level directory](https://github.com/ericwbailey/ench
 
 #### App/Website
 
-- [`CNAME`](https://github.com/ericwbailey/enchilada/blob/master/CNAME): Used to associate [Github Pages](https://pages.github.com/) with the domain you have registered. [[More info](https://help.github.com/articles/setting-up-your-pages-site-repository/)]
+- [`CNAME`](https://github.com/ericwbailey/enchilada/blob/master/source/CNAME): Used to associate [Github Pages](https://pages.github.com/) with the domain you have registered. [[More info](https://help.github.com/articles/setting-up-your-pages-site-repository/)]
 - [`.nvmrc`](https://github.com/ericwbailey/enchilada/blob/master/.nvmrc): Specifies which version of [Node](https://nodejs.org/en/) the project uses, for use with the automatic Node version manager program nvm. [[More info](https://github.com/creationix/nvm)]
 - [`gulpfile.js`](https://github.com/ericwbailey/enchilada/blob/master/gulpfile.js): Used to call the Gulp tasks stored in  `tasks/`. [[More info](https://github.com/gulpjs/gulp/blob/master/docs/README.md)]
 - [`package.json`](https://github.com/ericwbailey/enchilada/blob/master/package.json): Contains project metadata used to give information to [npm](https://www.npmjs.com/) that allows it to identify the project as well as handle the project's dependencies. [[More info](https://docs.npmjs.com/files/package.json)]
