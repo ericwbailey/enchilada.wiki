@@ -27,6 +27,7 @@ These links and terms help with understanding enchilada's general approach:
 
 ### General
 - [Web Developer Checklist](http://webdevchecklist.com/)
+- [Writing a Great README](https://medium.com/code-the-world/writing-a-great-readme-written-by-daniel-bader-4a02d1edc7a#.nejzd5zbo)
 
 ### Copywriting
 
@@ -42,6 +43,7 @@ These links and terms help with understanding enchilada's general approach:
     - What next?
 
 - [18F Content Guide](https://pages.18f.gov/content-guide/)
+- [Creating a Copywriting Style Guide: A better way to create content](https://medium.com/@shruthipadala/creating-a-copywriting-style-guide-6b07c0935953#.np5wpjy5u)
 - [Crafting a Design Persona](http://alistapart.com/article/crafting-a-design-persona)
 - [Is this my interface or yours?
 A piece about perspective](https://medium.com/@jsaito/is-this-my-interface-or-yours-b09a7a795256#.e7xi6dk9a)
