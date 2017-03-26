@@ -59,3 +59,4 @@ A piece about perspective](https://medium.com/@jsaito/is-this-my-interface-or-yo
 - [Mixins Better for Performance](http://csswizardry.com/2016/02/mixins-better-for-performance/)
 - [The ten commandments of sane style sheets](https://benfrain.com/the-ten-commandments-of-sane-style-sheets/)
 - [Scaling CSS Components with BEM, REMs, & EMs](https://www.lullabot.com/articles/scaling-css-components-with-bem-rems-ems)
+- [How we’re using Component Based Design](https://medium.com/@lewisplushumphreys/how-were-using-component-based-design-5f9e3176babb#.7pfuy9467)
