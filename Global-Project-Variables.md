@@ -16,7 +16,8 @@ Find/replace these variables to update enchilada to match your new project. Kept
 | `$$projectURL` | Project URL, don't include protocol (`http://`) or domain (`www.`). Remember to manually update GitHub's repo description to match. | `http://`**`magicalfishingsimulator2000`**`.com` |
 | `$$projectLanguage` | The [ISO standard language code](http://webdesign.about.com/od/localization/l/bllanguagecodes.htm) for the project's overall language. | `lang="`**`en-US`**`"` |
 | `$$projectLicense` | Name of the license the project is using. | `MIT License` |
-| `$$projectColor` | Main project color in hexadecimal, used for OS chrome coloring, theming, etc. | `#e313be` |
+| `$$projectThemeColor` | Main project color in hexadecimal, used for OS chrome coloring, theming, etc. | `#e313be` |
+| `$$projectBackgroundColor` | Color of the site background, used for transition between pages. | `#4a4a4a` |
 
 
 ## GitHub
