@@ -49,6 +49,7 @@ These links and terms help with understanding enchilada's general approach:
 A piece about perspective](https://medium.com/@jsaito/is-this-my-interface-or-yours-b09a7a795256#.e7xi6dk9a)
 - [Making a case for letter case](https://medium.com/@jsaito/making-a-case-for-letter-case-19d09f653c98#.ulgdkux46)
 - [Weak Words Kill Experiences](https://uxplanet.org/weak-words-kill-experiences-3c1b48960ce0?ref=uxdesignweekly#.1atcwye0p)
+- [Hofstede’s cultural dimensions](https://geert-hofstede.com/national-culture.html)
 
 ### CSS/Sass
 
