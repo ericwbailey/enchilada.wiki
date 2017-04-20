@@ -32,6 +32,7 @@ Files contained in the [top-level directory](https://github.com/ericwbailey/ench
 
 #### App/Website
 
+- [`browserslist`](https://github.com/ericwbailey/enchilada/blob/master/browserslist): Used to set the minimum supported browsers for things such as Autoprefixer. [[More info](http://browserl.ist/)]
 - [`CNAME`](https://github.com/ericwbailey/enchilada/blob/master/source/CNAME): Used to associate [Github Pages](https://pages.github.com/) with the domain you have registered. [[More info](https://help.github.com/articles/setting-up-your-pages-site-repository/)]
 - [`.nvmrc`](https://github.com/ericwbailey/enchilada/blob/master/.nvmrc): Specifies which version of [Node](https://nodejs.org/en/) the project uses, for use with the automatic Node version manager program nvm. [[More info](https://github.com/creationix/nvm)]
 - [`gulpfile.js`](https://github.com/ericwbailey/enchilada/blob/master/gulpfile.js): Used to call the Gulp tasks stored in  `tasks/`. [[More info](https://github.com/gulpjs/gulp/blob/master/docs/README.md)]
