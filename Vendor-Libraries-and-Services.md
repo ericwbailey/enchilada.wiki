@@ -6,7 +6,6 @@ enchilada uses the following vendor-provided libraries:
 That debugs & checks the accessibility of your designs
 - [DiagnostiCSS](http://diagnosticss.github.io/): Visually detect any potentially invalid or inaccessible HTML markup
 - [Family.scss](http://lukyvj.github.io/family.scss/): a set of 26 smart Sass mixins which will help you to manage the style of `:nth-child`’ified elements, in an easy and classy way.
-- [fukol-grids](https://github.com/Heydon/fukol-grids): A lightweight, breakpoint free, completely responsive, element query driven, progressive enhancement based CSS grid framework.
 - [mappy-breakpoints](https://github.com/zellwk/mappy-breakpoints): Mappy Breakpoints is a breakpoint mixin I have hacked together to streamline web development when using a Sass map to hold the breakpoint plugin.
 - [pesticide.io](http://pesticide.io/): Used to quickly debug CSS layout issues by toggling different colored outlines on every element.
 
