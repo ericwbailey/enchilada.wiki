@@ -18,7 +18,7 @@ The full name of the project's author. Ex: `Eric Bailey`
 Project author's email address. Ex: `eric.w.bailey​@​gmail.com`
 
 ### `$$projectAuthorURL`
-Project author's personal webpage (can be social media profile page). Ex: `http​:​//ericwbailey​.​design`
+Project author's personal webpage (can be social media profile page). Ex: `http​s:​//ericwbailey​.​design`
 
 ### `$$projectFullDescription`
 Full description of the project. Remember to manually update GitHub's repo description to match. Ex: `A simple game about fishing in a fantasy world. Use spells and magical artifacts to catch the big one!` 
