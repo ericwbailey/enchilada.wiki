@@ -20,6 +20,7 @@ Files contained in the [top-level directory](https://github.com/ericwbailey/ench
 
 - [`CHANGELOG.md`](https://github.com/ericwbailey/enchilada/blob/master/CHANGELOG.md): A curated, chronologically ordered list of notable changes for each version of a project. [[More info](http://keepachangelog.com/)]
 - [`contributing.json`](https://github.com/ericwbailey/enchilada/blob/master/contributing.json): Specifies the rules for Commit Messages, Pull Requests, and Issues. [[More info](https://gitmagic.io/rules/)]
+- [`CODE_OF_CONDUCT.md`](https://github.com/ericwbailey/enchilada/blob/master/CODE_OF_CONDUCT.md): Provides guidelines for acceptable behavior. [[More info](http://contributor-covenant.org/)]
 - [`CONTRIBUTING.md`](https://github.com/ericwbailey/enchilada/blob/master/CONTRIBUTING.md): Provides instructions on how to help out with the project. [[More info](https://github.com/blog/1184-contributing-guidelines)]
 - [`.gitignore`](https://github.com/ericwbailey/enchilada/blob/master/.gitignore): Tells Git which files and directories to leave out of source control. [[More info](https://help.github.com/articles/ignoring-files/)]
 - [`.git-commit-template`](https://github.com/ericwbailey/enchilada/blob/master/.git-commit-template): Specifies what the project is looking for in a git commit message. [[More info](http://codeinthehole.com/writing/a-useful-template-for-commit-messages/)]
