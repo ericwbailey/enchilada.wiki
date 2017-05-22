@@ -24,7 +24,7 @@
 - [Command Line Tasks](https://github.com/ericwbailey/enchilada/wiki/Command-Line-Tasks)
 - [Vendor Libraries and Services](https://github.com/ericwbailey/enchilada/wiki/Vendor-Libraries-and-Services)
     1. [CSS/Sass](https://github.com/ericwbailey/enchilada/wiki/Vendor-Libraries-and-Services#csssass)
-    - [Git/GitHub](https://github.com/ericwbailey/enchilada/wiki/Vendor-Libraries-and-Services#gitgithub)
+    - [Git/GitHub/NPM](https://github.com/ericwbailey/enchilada/wiki/Vendor-Libraries-and-Services#gitgithubnpm)
     - [JavaScript](https://github.com/ericwbailey/enchilada/wiki/Vendor-Libraries-and-Services#javascript)
 - [References and Jargon](https://github.com/ericwbailey/enchilada/wiki/References-and-Jargon)
     1. [Jargon](https://github.com/ericwbailey/enchilada/wiki/References-and-Jargon#jargon)

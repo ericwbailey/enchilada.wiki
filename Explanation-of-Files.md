@@ -16,7 +16,7 @@ Files contained in the [top-level directory](https://github.com/ericwbailey/ench
 - [`.scss-lint.yml`](https://github.com/ericwbailey/enchilada/blob/master/.scss-lint.yml): Provides warnings for common Sass errors. [[More info](https://github.com/brigade/scss-lint)]
 - [`.stylelintrc`](https://github.com/ericwbailey/enchilada/blob/master/.stylelintrc): Provides warnings for common CSS and CSS-like stylesheets. [[More info](http://stylelint.io/)]
 
-#### Git/GitHub
+#### Git/GitHub/NPM
 
 - [`CHANGELOG.md`](https://github.com/ericwbailey/enchilada/blob/master/CHANGELOG.md): A curated, chronologically ordered list of notable changes for each version of a project. [[More info](http://keepachangelog.com/)]
 - [`contributing.json`](https://github.com/ericwbailey/enchilada/blob/master/contributing.json): Specifies the rules for Commit Messages, Pull Requests, and Issues. [[More info](https://gitmagic.io/rules/)]
@@ -29,6 +29,7 @@ Files contained in the [top-level directory](https://github.com/ericwbailey/ench
 - [`ISSUE_TEMPLATE.md`](https://github.com/ericwbailey/enchilada/blob/master/ISSUE_TEMPLATE.md): Provides a template with helpful prompts for submitting an issue. [[More info](https://help.github.com/articles/creating-an-issue-template-for-your-repository/)]
 - [`labels.json`](https://github.com/ericwbailey/enchilada/blob/master/labels.json): Uses [git-labelmaker](https://github.com/himynameisdave/git-labelmaker) to create standardized Github labels for Issues and Pull Requests. [[More info](https://medium.com/@dave_lunny/sane-github-labels-c5d2e6004b63#.1apdqkxpc)]
 - [`LICENSE`](https://github.com/ericwbailey/enchilada/blob/master/LICENSE): Provides full legal disclosure for the project. [[More info](http://choosealicense.com/)]
+- [`.npmignore`](https://github.com/ericwbailey/enchilada/blob/master/.npmignore): Tells NPM which files and directories to leave out of source control. [[More info](https://docs.npmjs.com/misc/developers#keeping-files-out-of-your-package)]
 - [`PULL_REQUEST_TEMPLATE.md`](https://github.com/ericwbailey/enchilada/blob/master/PULL_REQUEST_TEMPLATE.md): Provides a template with helpful prompts for submitting an issue. [[More info](https://help.github.com/articles/creating-a-pull-request-template-for-your-repository/)]
 
 #### App/Website
