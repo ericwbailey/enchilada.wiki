@@ -46,11 +46,12 @@ These links and terms help with understanding enchilada's general approach:
 - [Creating a Copywriting Style Guide: A better way to create content](https://medium.com/@shruthipadala/creating-a-copywriting-style-guide-6b07c0935953#.np5wpjy5u)
 - [Crafting a Design Persona](http://alistapart.com/article/crafting-a-design-persona)
 - [Designing inclusively](https://medium.com/simple-human/designing-inclusively-5442ca2850ba)
+- [Hofstede’s cultural dimensions](https://geert-hofstede.com/national-culture.html)
 - [Is this my interface or yours?
 A piece about perspective](https://medium.com/@jsaito/is-this-my-interface-or-yours-b09a7a795256#.e7xi6dk9a)
 - [Making a case for letter case](https://medium.com/@jsaito/making-a-case-for-letter-case-19d09f653c98#.ulgdkux46)
 - [Weak Words Kill Experiences](https://uxplanet.org/weak-words-kill-experiences-3c1b48960ce0?ref=uxdesignweekly#.1atcwye0p)
-- [Hofstede’s cultural dimensions](https://geert-hofstede.com/national-culture.html)
+- [What is readability and why should content editors care about it?](http://centerforplainlanguage.org/what-is-readability/)
 - [Writing Accessible Content](https://foxland.fi/writing-accessible-content/)
 
 ### CSS/Sass
@@ -63,7 +64,6 @@ A piece about perspective](https://medium.com/@jsaito/is-this-my-interface-or-yo
 - [The ten commandments of sane style sheets](https://benfrain.com/the-ten-commandments-of-sane-style-sheets/)
 - [Scaling CSS Components with BEM, REMs, & EMs](https://www.lullabot.com/articles/scaling-css-components-with-bem-rems-ems)
 - [How we’re using Component Based Design](https://medium.com/@lewisplushumphreys/how-were-using-component-based-design-5f9e3176babb#.7pfuy9467)
-
 
 ### Server
 
