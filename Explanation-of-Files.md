@@ -30,6 +30,7 @@ Files contained in the [top-level directory](https://github.com/ericwbailey/ench
 - [`labels.json`](https://github.com/ericwbailey/enchilada/blob/master/labels.json): Uses [git-labelmaker](https://github.com/himynameisdave/git-labelmaker) to create standardized Github labels for Issues and Pull Requests. [[More info](https://medium.com/@dave_lunny/sane-github-labels-c5d2e6004b63#.1apdqkxpc)]
 - [`LICENSE`](https://github.com/ericwbailey/enchilada/blob/master/LICENSE): Provides full legal disclosure for the project. [[More info](http://choosealicense.com/)]
 - [`.npmignore`](https://github.com/ericwbailey/enchilada/blob/master/.npmignore): Tells NPM which files and directories to leave out of source control. [[More info](https://docs.npmjs.com/misc/developers#keeping-files-out-of-your-package)]
+- [`package-lock.json`](https://github.com/ericwbailey/enchilada/blob/master/package-lock.json): Helps other devs work with dependency versioning. [[More info](https://docs.npmjs.com/files/package-lock.json)]
 - [`PULL_REQUEST_TEMPLATE.md`](https://github.com/ericwbailey/enchilada/blob/master/PULL_REQUEST_TEMPLATE.md): Provides a template with helpful prompts for submitting an issue. [[More info](https://help.github.com/articles/creating-a-pull-request-template-for-your-repository/)]
 
 #### App/Website
