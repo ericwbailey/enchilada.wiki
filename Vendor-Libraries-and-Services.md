@@ -2,12 +2,8 @@ enchilada uses the following vendor-provided libraries:
 
 ## CSS/Sass
 
-- [AcceCSS](https://lukyvj.github.io/accecss/): A Sass Mixin
-That debugs & checks the accessibility of your designs
-- [DiagnostiCSS](http://diagnosticss.github.io/): Visually detect any potentially invalid or inaccessible HTML markup
 - [Family.scss](http://lukyvj.github.io/family.scss/): a set of 26 smart Sass mixins which will help you to manage the style of `:nth-child`’ified elements, in an easy and classy way.
 - [mappy-breakpoints](https://github.com/zellwk/mappy-breakpoints): Mappy Breakpoints is a breakpoint mixin I have hacked together to streamline web development when using a Sass map to hold the breakpoint plugin.
-- [pesticide.io](http://pesticide.io/): Used to quickly debug CSS layout issues by toggling different colored outlines on every element.
 
 ## Git/GitHub
 
@@ -22,3 +18,12 @@ That debugs & checks the accessibility of your designs
 
 - [jQuery](https://jquery.com/): jQuery is a fast, small, and feature-rich JavaScript library. It makes things like HTML document traversal and manipulation, event handling, animation, and Ajax much simpler with an easy-to-use API that works across a multitude of browsers.
 - [loadCSS](https://github.com/filamentgroup/loadCSS):  A function for loading CSS asynchronously.
+
+## Optional Extensions
+
+The following libraries are handy for auditing. Install and use as needed.
+
+- [AcceCSS](https://lukyvj.github.io/accecss/): A Sass Mixin
+That debugs & checks the accessibility of your designs
+- [DiagnostiCSS](http://diagnosticss.github.io/): Visually detect any potentially invalid or inaccessible HTML markup
+- [pesticide.io](http://pesticide.io/): Used to quickly debug CSS layout issues by toggling different colored outlines on every element.
