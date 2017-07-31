@@ -46,6 +46,7 @@ These links and terms help with understanding enchilada's general approach:
 - [Creating a Copywriting Style Guide: A better way to create content](https://medium.com/@shruthipadala/creating-a-copywriting-style-guide-6b07c0935953#.np5wpjy5u)
 - [Crafting a Design Persona](http://alistapart.com/article/crafting-a-design-persona)
 - [Designing inclusively](https://medium.com/simple-human/designing-inclusively-5442ca2850ba)
+- [Effective UI Texts: Words to Avoid in Writing](https://icons8.com/articles/words-to-avoid-writing/)
 - [Hofstede’s cultural dimensions](https://geert-hofstede.com/national-culture.html)
 - [Is this my interface or yours?
 A piece about perspective](https://medium.com/@jsaito/is-this-my-interface-or-yours-b09a7a795256#.e7xi6dk9a)
