@@ -22,6 +22,7 @@ Files contained in the [top-level directory](https://github.com/ericwbailey/ench
 - [`contributing.json`](https://github.com/ericwbailey/enchilada/blob/master/contributing.json): Specifies the rules for Commit Messages, Pull Requests, and Issues. [[More info](https://gitmagic.io/rules/)]
 - [`CODE_OF_CONDUCT.md`](https://github.com/ericwbailey/enchilada/blob/master/CODE_OF_CONDUCT.md): Provides guidelines for acceptable behavior. [[More info](http://contributor-covenant.org/)]
 - [`CONTRIBUTING.md`](https://github.com/ericwbailey/enchilada/blob/master/CONTRIBUTING.md): Provides instructions on how to help out with the project. [[More info](https://github.com/blog/1184-contributing-guidelines)]
+- [`.gitattributes`](https://github.com/ericwbailey/enchilada/blob/master/.gitattributes): Tells Git which files are binary and which are text/code. [[More info](https://github.com/alexkaratarakis/gitattributes)]
 - [`.gitignore`](https://github.com/ericwbailey/enchilada/blob/master/.gitignore): Tells Git which files and directories to leave out of source control. [[More info](https://help.github.com/articles/ignoring-files/)]
 - [`.git-commit-template`](https://github.com/ericwbailey/enchilada/blob/master/.git-commit-template): Specifies what the project is looking for in a git commit message. [[More info](http://codeinthehole.com/writing/a-useful-template-for-commit-messages/)]
 - `.gitkeep`: These files are used to ensure empty directories are included in version control. They may be deleted when you clone the project, but should not affect the project's normal operation. [[More info](http://stackoverflow.com/questions/7229885/what-are-the-differences-between-gitignore-and-gitkeep)]
@@ -53,8 +54,7 @@ This directory is where the various command line tasks are stored. enchilada use
 
 This directory is where source files are placed and edited. Command line tasks will take these files and stitch the production site together.
 
-- [`browserconfig.xml`](https://github.com/ericwbailey/enchilada/blob/master/src/crossdomain.xml): Used to control how the behavior and appearance of a pinned site on Windows. [[More info](https://msdn.microsoft.com/en-us/library/dn320426%28v=vs.85%29.aspx)]
-- [`crossdomain.xml`](https://github.com/ericwbailey/enchilada/blob/master/src/crossdomain.xml): Used to control how information is handled between different sites. [[More info](http://www.adobe.com/devnet/adobe-media-server/articles/cross-domain-xml-for-streaming.html)]
+- [`browserconfig.xml`](https://github.com/ericwbailey/enchilada/blob/master/src/browserconfig.xml): Used to control how the behavior and appearance of a pinned site on Windows. [[More info](https://msdn.microsoft.com/en-us/library/dn320426%28v=vs.85%29.aspx)]
 - [`humans.txt`](https://github.com/ericwbailey/enchilada/blob/master/src/humans.txt): A colophon describing the team who helped make the project and what technologies they used. [[More info](http://humanstxt.org/)]
 - [`main.scss`](https://github.com/ericwbailey/enchilada/blob/master/src/main.scss): Loads all styling partials for the project, which are then compiled into CSS via Sass. [[More info](http://sass-lang.com/guide#topic-4)]
     - [`_config.scss`](https://github.com/ericwbailey/enchilada/blob/master/src/_config.scss): Used to set global project variables, such as type size, line height, grid gutters, etc.
