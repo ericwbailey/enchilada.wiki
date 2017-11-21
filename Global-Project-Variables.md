@@ -33,7 +33,7 @@ Project URL, don't include protocol (`http://`) or domain (`www.`). Remember to 
 The [ISO standard language code](http://webdesign.about.com/od/localization/l/bllanguagecodes.htm) for the project's overall language. Ex: `lang="`**`en-US`**`"`
 
 ### `$$projectLicense`
-Name of the license the project is using. Ex: `MIT License`
+[Keyword](https://help.github.com/articles/licensing-a-repository/#searching-github-by-license-type) of the license the project is using. Ex: `MIT License`
 
 ### `$$projectThemeColor`
 Main project color in hexadecimal, used for OS chrome coloring, theming, etc. Ex: `#e313be`
