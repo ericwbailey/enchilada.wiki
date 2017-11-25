@@ -70,4 +70,4 @@ A piece about perspective](https://medium.com/@jsaito/is-this-my-interface-or-yo
 
 ### Server
 
-- https://gist.github.com/ScottPhillips/1721489
+- [Common .htaccess Redirects](https://gist.github.com/ScottPhillips/1721489)
