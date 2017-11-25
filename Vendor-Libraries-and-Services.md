@@ -18,6 +18,8 @@ enchilada uses the following vendor-provided libraries:
 
 - [jQuery](https://jquery.com/): jQuery is a fast, small, and feature-rich JavaScript library. It makes things like HTML document traversal and manipulation, event handling, animation, and Ajax much simpler with an easy-to-use API that works across a multitude of browsers.
 - [loadCSS](https://github.com/filamentgroup/loadCSS):  A function for loading CSS asynchronously.
+- [Instantclick](http://instantclick.io/): Dramatically speeds up your website, making navigation effectively instant in most cases. 
+- [store.js](https://github.com/marcuswestin/store.js): Cross-browser storage for all use cases, used across the web.
 
 ## Optional Extensions
 
