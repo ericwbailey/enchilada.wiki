@@ -50,6 +50,7 @@ These links and terms help with understanding enchilada's general approach:
 - [Designing inclusively](https://medium.com/simple-human/designing-inclusively-5442ca2850ba)
 - [Effective UI Texts: Words to Avoid in Writing](https://icons8.com/articles/words-to-avoid-writing/)
 - [Hofstede’s cultural dimensions](https://geert-hofstede.com/national-culture.html)
+- [Introduction to Disability Terminology](http://disabilityinkidlit.com/2016/07/08/introduction-to-disability-terminology/)
 - [Is this my interface or yours?
 A piece about perspective](https://medium.com/@jsaito/is-this-my-interface-or-yours-b09a7a795256#.e7xi6dk9a)
 - [Making a case for letter case](https://medium.com/@jsaito/making-a-case-for-letter-case-19d09f653c98#.ulgdkux46)
