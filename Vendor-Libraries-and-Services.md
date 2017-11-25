@@ -21,9 +21,11 @@ enchilada uses the following vendor-provided libraries:
 
 ## Optional Extensions
 
-The following libraries are handy for auditing. Install and use as needed.
+Handy for auditing and quality of life. Install and use as needed.
 
+- [Accesslint)](https://github.com/marketplace/accesslint)
 - [AcceCSS](https://lukyvj.github.io/accecss/): A Sass Mixin
 That debugs & checks the accessibility of your designs
 - [DiagnostiCSS](http://diagnosticss.github.io/): Visually detect any potentially invalid or inaccessible HTML markup
 - [pesticide.io](http://pesticide.io/): Used to quickly debug CSS layout issues by toggling different colored outlines on every element.
+- [Sedy](https://marmelab.com/https://marmelab.com/sedy/)
