@@ -30,7 +30,7 @@ Follow these steps to prepare you project:
 - [Search the code](https://atom.io/packages/todo-show) for `REVIEW:` to check for things you might want to tweak
 - Enable [publishing from GitHub Pages](https://help.github.com/articles/configuring-a-publishing-source-for-github-pages/#publishing-your-github-pages-site-from-a-docs-folder-on-your-master-branch) if you want to host on GitHub
 - Push the code back up to your new GitHub project repo
-- Integrate services such as [Hound](http://houndci.com/) and [GitMagic](http://gitmagic.io/), if desired
+- Integrate [additional vendor libraries and services](https://github.com/ericwbailey/enchilada/wiki/Vendor-Libraries-and-Services#optional-extensions), if desired
 - Run `gulp` from the command line. This will build the project and open it in your default browser
 
 ## Flow
