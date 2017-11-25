@@ -41,7 +41,6 @@ These links and terms help with understanding enchilada's general approach:
     - How often?
     - For whom?
     - What next?
-
 - [18F Content Guide](https://pages.18f.gov/content-guide/)
 - [7 guidelines for writing accessible microcopy](https://blog.prototypr.io/7-guidelines-for-writing-accessible-microcopy-8d52575f5d8e)
 - [A simple approach to improving form design](https://medium.com/clear-left-thinking/a-simple-approach-to-improving-form-design-cff22deb6df)
