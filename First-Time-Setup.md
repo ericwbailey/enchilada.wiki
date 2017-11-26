@@ -16,22 +16,30 @@ Additionally, familiarity with the following techniques will be helpful:
 
 ## Scaffolding
 
-Follow these steps to prepare you project:
+Follow these steps to prepare, configure, and deploy you project:
 
-1. Clone the project to your desired local location: `git clone git@github.com:ericwbailey/enchilada.git`
-- Pick a [suitable license](http://choosealicense.com/) and update it in [`LICENSE`](https://github.com/ericwbailey/enchilada/blob/master/LICENSE)
-- Find/replace all applicable [Global Project Variables](https://github.com/ericwbailey/enchilada/wiki/Global-Project-Variables)
-- Tweak [linters](https://github.com/ericwbailey/enchilada/wiki/Explanation-of-Files#editing-and-linting) as desired
-- Review and update [`CHANGELOG.md`](https://github.com/ericwbailey/enchilada/blob/master/CHANGELOG.md)
-- Review and update [`README.md`](https://github.com/ericwbailey/enchilada/blob/master/README.md)
-- Review and update [`package.json`](https://github.com/ericwbailey/enchilada/blob/master/package.json)
-- Run `npm install` from the command line. This will download all the required dependencies needed to run the site from [NPM](http://npmjs.com/)
-- Run [`git-labelmaker`](https://github.com/himynameisdave/git-labelmaker), and remember to delete the default GitHub labels
-- [Search the code](https://atom.io/packages/todo-show) for `REVIEW:` to check for things you might want to tweak
-- Enable [publishing from GitHub Pages](https://help.github.com/articles/configuring-a-publishing-source-for-github-pages/#publishing-your-github-pages-site-from-a-docs-folder-on-your-master-branch) if you want to host on GitHub
-- Push the code back up to your new GitHub project repo
-- Integrate [additional vendor libraries and services](https://github.com/ericwbailey/enchilada/wiki/Vendor-Libraries-and-Services#optional-extensions), if desired
-- Run `gulp` from the command line. This will build the project and open it in your default browser
+### Preparation
+
+1. Clone the project to your desired local location, naming the folder after something that relates to your project: `git clone git@github.com:ericwbailey/enchilada.git` 
+1. Run [`git-labelmaker`](https://github.com/himynameisdave/git-labelmaker) and delete the default GitHub Issue labels
+1. Pick a [suitable license](http://choosealicense.com/) and update it in [`LICENSE`](https://github.com/ericwbailey/enchilada/blob/master/LICENSE)
+1. Tweak [linters](https://github.com/ericwbailey/enchilada/wiki/Explanation-of-Files#editing-and-linting) as desired
+1. Change each instance of `*` for each line featuring a [Global Project Variable](https://github.com/ericwbailey/enchilada/wiki/Global-Project-Variables) in the [Makefile](https://github.com/ericwbailey/enchilada/blob/master/Makefile) for the `replace` task
+1. Run `make`. This will change node to use version 7 via [nvm](https://github.com/creationix/nvm), update project variables in the code, install project dependencies, and build and run the project 
+
+### Configuration
+
+1. Review [`CHANGELOG.md`](https://github.com/ericwbailey/enchilada/blob/master/CHANGELOG.md) and update as needed
+1. Review [`README.md`](https://github.com/ericwbailey/enchilada/blob/master/README.md) and update as needed
+1. Review [`package.json`](https://github.com/ericwbailey/enchilada/blob/master/package.json) and update as needed
+1. [Search the code](https://atom.io/packages/todo-show) for `REVIEW:` to check for things you might want to tweak
+1. Integrate [additional vendor libraries and services](https://github.com/ericwbailey/enchilada/wiki/Vendor-Libraries-and-Services#optional-extensions), if desired
+
+### Deploy
+
+1. Enable [publishing from GitHub Pages](https://help.github.com/articles/configuring-a-publishing-source-for-github-pages/#publishing-your-github-pages-site-from-a-docs-folder-on-your-master-branch) if you want to host on GitHub
+1. Push code back up to your new GitHub project repo
+1. For other sessions, run `gulp` from the command line to rebuild the project and open it in your default browser
 
 ## Flow
 
