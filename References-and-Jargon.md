@@ -12,7 +12,7 @@ These links and terms help with understanding enchilada's general approach:
 ### Building
 
 1. **Base:** The basic, "core" aspects of the project. Used to set defaults and fallbacks.
-- **Element:** Elements are the smallest pieces used to construct the larger parts of the interface. Typically assigned to HTML tags (ex: a video play button).
+1. **Element:** Elements are the smallest pieces used to construct the larger parts of the interface. Typically assigned to HTML tags (ex: a video play button).
 1. **Component:** Components are collections of Elements used to perform a single action (ex: a video player bar).
 1. **Object:** Objects are collections of multiple Components used to perform a task (ex: a video player).
 1. **Layout:** Layout is anything used to position the larger areas of the site (ex: the wrapper for the video player area).
