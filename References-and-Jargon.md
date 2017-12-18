@@ -26,6 +26,7 @@ These links and terms help with understanding enchilada's general approach:
 ## References
 
 ### General
+- [The Front-End Checklist](https://frontendchecklist.io/)
 - [Web Developer Checklist](http://webdevchecklist.com/)
 - [Writing a Great README](https://medium.com/code-the-world/writing-a-great-readme-written-by-daniel-bader-4a02d1edc7a#.nejzd5zbo)
 
