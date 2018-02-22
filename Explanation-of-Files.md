@@ -19,6 +19,7 @@ Files contained in the [top-level directory](https://github.com/ericwbailey/ench
 #### Git/GitHub/NPM
 
 - [`CHANGELOG.md`](https://github.com/ericwbailey/enchilada/blob/master/CHANGELOG.md): A curated, chronologically ordered list of notable changes for each version of a project. [[More info](http://keepachangelog.com/)]
+- [`CODEOWNERS`](https://github.com/ericwbailey/enchilada/blob/master/CODEOWNERS): Defines individuals or teams that are responsible for code repository. [[More info](https://help.github.com/articles/about-codeowners/)]
 - [`contributing.json`](https://github.com/ericwbailey/enchilada/blob/master/contributing.json): Specifies the rules for Commit Messages, Pull Requests, and Issues. [[More info](https://gitmagic.io/rules/)]
 - [`CODE_OF_CONDUCT.md`](https://github.com/ericwbailey/enchilada/blob/master/CODE_OF_CONDUCT.md): Provides guidelines for acceptable behavior. [[More info](http://contributor-covenant.org/)]
 - [`CONTRIBUTING.md`](https://github.com/ericwbailey/enchilada/blob/master/CONTRIBUTING.md): Provides instructions on how to help out with the project. [[More info](https://github.com/blog/1184-contributing-guidelines)]
