@@ -55,9 +55,11 @@ These links and terms help with understanding enchilada's general approach:
 - [Is this my interface or yours?
 A piece about perspective](https://medium.com/@jsaito/is-this-my-interface-or-yours-b09a7a795256#.e7xi6dk9a)
 - [Making a case for letter case](https://medium.com/@jsaito/making-a-case-for-letter-case-19d09f653c98#.ulgdkux46)
+- [My 6 Point Microcopy Checklist for Non-UX Writers](https://medium.com/swlh/my-6-point-microcopy-checklist-for-non-ux-writers-634eb52b29c9)
 - [Weak Words Kill Experiences](https://uxplanet.org/weak-words-kill-experiences-3c1b48960ce0?ref=uxdesignweekly#.1atcwye0p)
 - [What is readability and why should content editors care about it?](http://centerforplainlanguage.org/what-is-readability/)
 - [Writing Accessible Content](https://foxland.fi/writing-accessible-content/)
+
 
 ### CSS/Sass
 
