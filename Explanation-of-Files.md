@@ -29,35 +29,78 @@ Provides warnings for common Sass errors. [[More info](https://github.com/brigad
 ##### [`.stylelintrc`](https://github.com/ericwbailey/enchilada/blob/master/.stylelintrc)
 Provides warnings for common CSS and CSS-like stylesheets. [[More info](http://stylelint.io/)]
 
-
 #### Git/GitHub/NPM
 
-- [`CHANGELOG.md`](https://github.com/ericwbailey/enchilada/blob/master/CHANGELOG.md): A curated, chronologically ordered list of notable changes for each version of a project. [[More info](http://keepachangelog.com/)]
-- [`CODEOWNERS`](https://github.com/ericwbailey/enchilada/blob/master/CODEOWNERS): Defines individuals or teams that are responsible for code repository. [[More info](https://help.github.com/articles/about-codeowners/)]
-- [`contributing.json`](https://github.com/ericwbailey/enchilada/blob/master/contributing.json): Specifies the rules for Commit Messages, Pull Requests, and Issues. [[More info](https://gitmagic.io/rules/)]
-- [`CODE_OF_CONDUCT.md`](https://github.com/ericwbailey/enchilada/blob/master/CODE_OF_CONDUCT.md): Provides guidelines for acceptable behavior. [[More info](http://contributor-covenant.org/)]
-- [`CONTRIBUTING.md`](https://github.com/ericwbailey/enchilada/blob/master/CONTRIBUTING.md): Provides instructions on how to help out with the project. [[More info](https://github.com/blog/1184-contributing-guidelines)]
-- [`.gitattributes`](https://github.com/ericwbailey/enchilada/blob/master/.gitattributes): Tells Git which files are binary and which are text/code. [[More info](https://github.com/alexkaratarakis/gitattributes)]
-- [`.gitignore`](https://github.com/ericwbailey/enchilada/blob/master/.gitignore): Tells Git which files and directories to leave out of source control. [[More info](https://help.github.com/articles/ignoring-files/)]
-- [`.git-commit-template`](https://github.com/ericwbailey/enchilada/blob/master/.git-commit-template): Specifies what the project is looking for in a git commit message. [[More info](http://codeinthehole.com/writing/a-useful-template-for-commit-messages/)]
-- `.gitkeep`: These files are used to ensure empty directories are included in version control. They may be deleted when you clone the project, but should not affect the project's normal operation. [[More info](http://stackoverflow.com/questions/7229885/what-are-the-differences-between-gitignore-and-gitkeep)]
-- [`.hound.yml`](https://github.com/ericwbailey/enchilada/blob/master/.hound.yml): Specifies the rules for code style formatting for Pull Requests. [[More info](https://houndci.com/)]
-- [`ISSUE_TEMPLATE.md`](https://github.com/ericwbailey/enchilada/blob/master/ISSUE_TEMPLATE.md): Provides a template with helpful prompts for submitting an issue. [[More info](https://help.github.com/articles/creating-an-issue-template-for-your-repository/)]
-- [`labels.json`](https://github.com/ericwbailey/enchilada/blob/master/labels.json): Uses [git-labelmaker](https://github.com/himynameisdave/git-labelmaker) to create standardized Github labels for Issues and Pull Requests. [[More info](https://medium.com/@dave_lunny/sane-github-labels-c5d2e6004b63#.1apdqkxpc)]
-- [`LICENSE`](https://github.com/ericwbailey/enchilada/blob/master/LICENSE): Provides full legal disclosure for the project. [[More info](http://choosealicense.com/)]
-- [`.npmignore`](https://github.com/ericwbailey/enchilada/blob/master/.npmignore): Tells NPM which files and directories to leave out of source control. [[More info](https://docs.npmjs.com/misc/developers#keeping-files-out-of-your-package)]
-- [`package-lock.json`](https://github.com/ericwbailey/enchilada/blob/master/package-lock.json): Helps other devs work with dependency versioning. [[More info](https://docs.npmjs.com/files/package-lock.json)]
-- [`PULL_REQUEST_TEMPLATE.md`](https://github.com/ericwbailey/enchilada/blob/master/PULL_REQUEST_TEMPLATE.md): Provides a template with helpful prompts for submitting an issue. [[More info](https://help.github.com/articles/creating-a-pull-request-template-for-your-repository/)]
+##### [`CHANGELOG.md`](https://github.com/ericwbailey/enchilada/blob/master/CHANGELOG.md)
+A curated, chronologically ordered list of notable changes for each version of a project. [[More info](http://keepachangelog.com/)]
+
+##### [`CODEOWNERS`](https://github.com/ericwbailey/enchilada/blob/master/CODEOWNERS)
+Defines individuals or teams that are responsible for code repository. [[More info](https://help.github.com/articles/about-codeowners/)]
+
+##### [`contributing.json`](https://github.com/ericwbailey/enchilada/blob/master/contributing.json)
+Specifies the rules for Commit Messages, Pull Requests, and Issues. [[More info](https://gitmagic.io/rules/)]
+
+##### [`CODE_OF_CONDUCT.md`](https://github.com/ericwbailey/enchilada/blob/master/CODE_OF_CONDUCT.md)
+Provides guidelines for acceptable behavior. [[More info](http://contributor-covenant.org/)]
+
+##### [`CONTRIBUTING.md`](https://github.com/ericwbailey/enchilada/blob/master/CONTRIBUTING.md)
+Provides instructions on how to help out with the project. [[More info](https://github.com/blog/1184-contributing-guidelines)]
+
+##### [`.gitattributes`](https://github.com/ericwbailey/enchilada/blob/master/.gitattributes)
+Tells Git which files are binary and which are text/code. [[More info](https://github.com/alexkaratarakis/gitattributes)]
+
+##### [`.gitignore`](https://github.com/ericwbailey/enchilada/blob/master/.gitignore)
+Tells Git which files and directories to leave out of source control. [[More info](https://help.github.com/articles/ignoring-files/)]
+
+##### [`.git-commit-template`](https://github.com/ericwbailey/enchilada/blob/master/.git-commit-template)
+Specifies what the project is looking for in a git commit message. [[More info](http://codeinthehole.com/writing/a-useful-template-for-commit-messages/)]
+
+##### `.gitkeep`
+These files are used to ensure empty directories are included in version control. They may be deleted when you clone the project, but should not affect the project's normal operation. [[More info](http://stackoverflow.com/questions/7229885/what-are-the-differences-between-gitignore-and-gitkeep)]
+
+##### [`.hound.yml`](https://github.com/ericwbailey/enchilada/blob/master/.hound.yml)
+Specifies the rules for code style formatting for Pull Requests. [[More info](https://houndci.com/)]
+
+##### [`ISSUE_TEMPLATE.md`](https://github.com/ericwbailey/enchilada/blob/master/ISSUE_TEMPLATE.md)
+Provides a template with helpful prompts for submitting an issue. [[More info](https://help.github.com/articles/creating-an-issue-template-for-your-repository/)]
+
+##### [`labels.json`](https://github.com/ericwbailey/enchilada/blob/master/labels.json)
+Uses [git-labelmaker](https://github.com/himynameisdave/git-labelmaker) to create standardized Github labels for Issues and Pull Requests. [[More info](https://medium.com/@dave_lunny/sane-github-labels-c5d2e6004b63#.1apdqkxpc)]
+
+##### [`LICENSE`](https://github.com/ericwbailey/enchilada/blob/master/LICENSE)
+Provides full legal disclosure for the project. [[More info](http://choosealicense.com/)]
+
+##### [`.npmignore`](https://github.com/ericwbailey/enchilada/blob/master/.npmignore)
+Tells NPM which files and directories to leave out of source control. [[More info](https://docs.npmjs.com/misc/developers#keeping-files-out-of-your-package)]
+
+##### [`package-lock.json`](https://github.com/ericwbailey/enchilada/blob/master/package-lock.json)
+Helps other devs work with dependency versioning. [[More info](https://docs.npmjs.com/files/package-lock.json)]
+
+##### [`PULL_REQUEST_TEMPLATE.md`](https://github.com/ericwbailey/enchilada/blob/master/PULL_REQUEST_TEMPLATE.md)
+Provides a template with helpful prompts for submitting an issue. [[More info](https://help.github.com/articles/creating-a-pull-request-template-for-your-repository/)]
 
 #### App/Website
 
-- [`.browserslistrc`](https://github.com/ericwbailey/enchilada/blob/master/.browserslistrc): Used to set the minimum supported browsers for things such as Autoprefixer. [[More info](http://browserl.ist/)]
-- [`CNAME`](https://github.com/ericwbailey/enchilada/blob/master/source/CNAME): Used to associate [Github Pages](https://pages.github.com/) with the domain you have registered. [[More info](https://help.github.com/articles/setting-up-your-pages-site-repository/)]
-- [`.nvmrc`](https://github.com/ericwbailey/enchilada/blob/master/.nvmrc): Specifies which version of [Node](https://nodejs.org/en/) the project uses, for use with the automatic Node version manager program nvm. [[More info](https://github.com/creationix/nvm)]
-- [`gulpfile.js`](https://github.com/ericwbailey/enchilada/blob/master/gulpfile.js): Used to call the Gulp tasks stored in  `tasks/`. [[More info](http://gulpjs.com/)]
-- [`homepage.md`](https://github.com/ericwbailey/enchilada/blob/master/source/homepage.md): Used to set the intro content for the KSS styleguide generator. [[More info](https://github.com/kss-node/kss-node)]
-- [`package.json`](https://github.com/ericwbailey/enchilada/blob/master/package.json): Contains project metadata used to give information to [npm](https://www.npmjs.com/) that allows it to identify the project as well as handle the project's dependencies. [[More info](https://docs.npmjs.com/files/package.json)]
-- [`.ruby-version`](https://github.com/ericwbailey/enchilada/blob/master/.ruby-version): Specifies which version of [Ruby](https://www.ruby-lang.org/en/) the project uses, for use with the automatic Ruby version manager program rbenv. [[More info](https://github.com/rbenv/rbenv)]
+##### [`.browserslistrc`](https://github.com/ericwbailey/enchilada/blob/master/.browserslistrc)
+Used to set the minimum supported browsers for things such as Autoprefixer. [[More info](http://browserl.ist/)]
+
+##### [`CNAME`](https://github.com/ericwbailey/enchilada/blob/master/source/CNAME)
+Used to associate [Github Pages](https://pages.github.com/) with the domain you have registered. [[More info](https://help.github.com/articles/setting-up-your-pages-site-repository/)]
+
+##### [`.nvmrc`](https://github.com/ericwbailey/enchilada/blob/master/.nvmrc)
+Specifies which version of [Node](https://nodejs.org/en/) the project uses, for use with the automatic Node version manager program nvm. [[More info](https://github.com/creationix/nvm)]
+
+##### [`gulpfile.js`](https://github.com/ericwbailey/enchilada/blob/master/gulpfile.js)
+Used to call the Gulp tasks stored in  `tasks/`. [[More info](http://gulpjs.com/)]
+
+##### [`homepage.md`](https://github.com/ericwbailey/enchilada/blob/master/source/homepage.md)
+Used to set the intro content for the KSS styleguide generator. [[More info](https://github.com/kss-node/kss-node)]
+
+##### [`package.json`](https://github.com/ericwbailey/enchilada/blob/master/package.json)
+Contains project metadata used to give information to [npm](https://www.npmjs.com/) that allows it to identify the project as well as handle the project's dependencies. [[More info](https://docs.npmjs.com/files/package.json)]
+
+##### [`.ruby-version`](https://github.com/ericwbailey/enchilada/blob/master/.ruby-version)
+Specifies which version of [Ruby](https://www.ruby-lang.org/en/) the project uses, for use with the automatic Ruby version manager program rbenv. [[More info](https://github.com/rbenv/rbenv)]
 
 ### Directories
 
