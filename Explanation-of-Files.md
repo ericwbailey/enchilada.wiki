@@ -8,13 +8,27 @@ Files contained in the [top-level directory](https://github.com/ericwbailey/ench
 
 #### Editing and Linting
 
-- [`.editorconfig`](https://github.com/ericwbailey/enchilada/blob/master/.editorconfig): Helps to define a consistent coding style between different developers and code editors. [[More info](http://editorconfig.org/)]
-- [`.htmlhintrc`](https://github.com/ericwbailey/enchilada/blob/master/.htmlhintrc): Provides warnings for common HTML errors. [[More info](http://htmlhint.com/)]
-- [`.jshintrc`](https://github.com/ericwbailey/enchilada/blob/master/.jshintrc): Provides warnings for common JavaScript errors. [[More info](http://jshint.com/about/)]
-- [`.proselintrc`](https://github.com/ericwbailey/enchilada/blob/master/.proselintrc): Provides warnings for common writing errors. [[More info](http://proselint.com/)]
-- [`.remarkrc`](https://github.com/ericwbailey/enchilada/blob/master/.remarkrc): Provides warnings for common Markdown formatting errors. [[More info](http://remark.js.org/)]
-- [`.scss-lint.yml`](https://github.com/ericwbailey/enchilada/blob/master/.scss-lint.yml): Provides warnings for common Sass errors. [[More info](https://github.com/brigade/scss-lint)]
-- [`.stylelintrc`](https://github.com/ericwbailey/enchilada/blob/master/.stylelintrc): Provides warnings for common CSS and CSS-like stylesheets. [[More info](http://stylelint.io/)]
+##### [`.editorconfig`](https://github.com/ericwbailey/enchilada/blob/master/.editorconfig)
+Helps to define a consistent coding style between different developers and code editors. [[More info](http://editorconfig.org/)]
+
+##### [`.htmlhintrc`](https://github.com/ericwbailey/enchilada/blob/master/.htmlhintrc)
+Provides warnings for common HTML errors. [[More info](http://htmlhint.com/)]
+
+##### [`.jshintrc`](https://github.com/ericwbailey/enchilada/blob/master/.jshintrc)
+Provides warnings for common JavaScript errors. [[More info](http://jshint.com/about/)]
+
+##### [`.proselintrc`](https://github.com/ericwbailey/enchilada/blob/master/.proselintrc)
+Provides warnings for common writing errors. [[More info](http://proselint.com/)]
+
+##### [`.remarkrc`](https://github.com/ericwbailey/enchilada/blob/master/.remarkrc)
+Provides warnings for common Markdown formatting errors. [[More info](http://remark.js.org/)]
+
+##### [`.scss-lint.yml`](https://github.com/ericwbailey/enchilada/blob/master/.scss-lint.yml)
+Provides warnings for common Sass errors. [[More info](https://github.com/brigade/scss-lint)]
+
+##### [`.stylelintrc`](https://github.com/ericwbailey/enchilada/blob/master/.stylelintrc)
+Provides warnings for common CSS and CSS-like stylesheets. [[More info](http://stylelint.io/)]
+
 
 #### Git/GitHub/NPM
 
