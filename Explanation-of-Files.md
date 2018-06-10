@@ -88,7 +88,7 @@ Used to set the minimum supported browsers for things such as Autoprefixer. [[Mo
 Used to associate [Github Pages](https://pages.github.com/) with the domain you have registered. [[More info](https://help.github.com/articles/setting-up-your-pages-site-repository/)]
 
 ##### [`.nvmrc`](https://github.com/ericwbailey/enchilada/blob/master/.nvmrc)
-Specifies which version of [Node](https://nodejs.org/en/) the project uses, for use with the automatic Node version manager program nvm. [[More info](https://github.com/creationix/nvm)]
+Specifies which version of [Node](https://nodejs.org/en/) the project uses, for use with the Node version manager program nvm. [[More info](https://github.com/creationix/nvm)]
 
 ##### [`gulpfile.js`](https://github.com/ericwbailey/enchilada/blob/master/gulpfile.js)
 Used to call the Gulp tasks stored in  `tasks/`. [[More info](http://gulpjs.com/)]
@@ -100,7 +100,7 @@ Used to set the intro content for the KSS styleguide generator. [[More info](htt
 Contains project metadata used to give information to [npm](https://www.npmjs.com/) that allows it to identify the project as well as handle the project's dependencies. [[More info](https://docs.npmjs.com/files/package.json)]
 
 ##### [`.ruby-version`](https://github.com/ericwbailey/enchilada/blob/master/.ruby-version)
-Specifies which version of [Ruby](https://www.ruby-lang.org/en/) the project uses, for use with the automatic Ruby version manager program rbenv. [[More info](https://github.com/rbenv/rbenv)]
+Specifies which version of [Ruby](https://www.ruby-lang.org/en/) the project uses, for use with the Ruby version manager program rbenv. [[More info](https://github.com/rbenv/rbenv)]
 
 ### Directories
 
@@ -121,13 +121,11 @@ A colophon describing the team who helped make the project and what technologies
 ##### [`main.scss`](https://github.com/ericwbailey/enchilada/blob/master/src/main.scss)
 Loads all styling partials for the project, which are then compiled into CSS via Sass. [[More info](http://sass-lang.com/guide#topic-4)]
 
-###### [`_config.scss`](https://github.com/ericwbailey/enchilada/blob/master/src/_config.scss)
-Used to set global project variables, such as type size, line height, grid gutters, etc.
+[`_config.scss`](https://github.com/ericwbailey/enchilada/blob/master/src/_config.scss): Used to set global project variables, such as type size, line height, grid gutters, etc.
 
-###### [`_toggles.scss`](https://github.com/ericwbailey/enchilada/blob/master/src/_toggles.scss)
-Used to set modes and toggles in the generated stylesheet. Modes are used to audit the page's styling, while toggles control the generation of functional CSS classes. enchilada primarily relies on Sass' `@mixin` functionality to generate efficient selectors, but invoking functional classes directly in the HTML may be desirable in certain situations. [[More info](https://marcelosomers.com/writing/rationalizing-functional-css/)]
+[`_toggles.scss`](https://github.com/ericwbailey/enchilada/blob/master/src/_toggles.scss): Used to set modes and toggles in the generated stylesheet. Modes are used to audit the page's styling, while toggles control the generation of functional CSS classes. enchilada primarily relies on Sass' `@mixin` functionality to generate efficient selectors, but invoking functional classes directly in the HTML may be desirable in certain situations. [[More info](https://marcelosomers.com/writing/rationalizing-functional-css/)]
 
-###### [`_shame.scss`](https://github.com/ericwbailey/enchilada/blob/master/src/_shame.scss): Temporarily contains hacky, quick-fix Sass in a single location until it can be refactored at a later date. [[More info](http://csswizardry.com/2013/04/shame-css/)]
+[`_shame.scss`](https://github.com/ericwbailey/enchilada/blob/master/src/_shame.scss): Temporarily contains hacky, quick-fix Sass in a single location until it can be refactored at a later date. [[More info](http://csswizardry.com/2013/04/shame-css/)]
 
 ##### [`manifest.json`](https://github.com/ericwbailey/enchilada/blob/master/src/manifest.json)
 A centralized location for web application metadata. Used by Android Chrome for titling and icons. [[More info](https://www.w3.org/2008/webapps/manifest/)]
