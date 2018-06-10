@@ -112,14 +112,28 @@ This directory is where the various command line tasks are stored. enchilada use
 
 This directory is where source files are placed and edited. Command line tasks will take these files and stitch the production site together.
 
-- [`browserconfig.xml`](https://github.com/ericwbailey/enchilada/blob/master/src/browserconfig.xml): Used to control how the behavior and appearance of a pinned site on Windows. [[More info](https://msdn.microsoft.com/en-us/library/dn320426%28v=vs.85%29.aspx)]
-- [`humans.txt`](https://github.com/ericwbailey/enchilada/blob/master/src/humans.txt): A colophon describing the team who helped make the project and what technologies they used. [[More info](http://humanstxt.org/)]
-- [`main.scss`](https://github.com/ericwbailey/enchilada/blob/master/src/main.scss): Loads all styling partials for the project, which are then compiled into CSS via Sass. [[More info](http://sass-lang.com/guide#topic-4)]
-    - [`_config.scss`](https://github.com/ericwbailey/enchilada/blob/master/src/_config.scss): Used to set global project variables, such as type size, line height, grid gutters, etc.
-    - [`_toggles.scss`](https://github.com/ericwbailey/enchilada/blob/master/src/_toggles.scss): Used to set modes and toggles in the generated stylesheet. Modes are used to audit the page's styling, while toggles control the generation of functional CSS classes. enchilada primarily relies on Sass' `@mixin` functionality to generate efficient selectors, but invoking functional classes directly in the HTML may be desirable in certain situations. [[More info](https://marcelosomers.com/writing/rationalizing-functional-css/)]
-    - [`_shame.scss`](https://github.com/ericwbailey/enchilada/blob/master/src/_shame.scss): Temporarily contains hacky, quick-fix Sass in a single location until it can be refactored at a later date. [[More info](http://csswizardry.com/2013/04/shame-css/)]
-- [`manifest.json`](https://github.com/ericwbailey/enchilada/blob/master/src/manifest.json): A centralized location for web application metadata. Used by Android Chrome for titling and icons. [[More info](https://www.w3.org/2008/webapps/manifest/)]
-- [`robots.txt`](https://github.com/ericwbailey/enchilada/blob/master/src/robots.txt): Instructions specifying behavior for automated scripts that that search the web. [[More info](http://www.robotstxt.org/)]
+##### [`browserconfig.xml`](https://github.com/ericwbailey/enchilada/blob/master/src/browserconfig.xml)
+Used to control how the behavior and appearance of a pinned site on Windows. [[More info](https://msdn.microsoft.com/en-us/library/dn320426%28v=vs.85%29.aspx)]
+
+##### [`humans.txt`](https://github.com/ericwbailey/enchilada/blob/master/src/humans.txt)
+A colophon describing the team who helped make the project and what technologies they used. [[More info](http://humanstxt.org/)]
+
+##### [`main.scss`](https://github.com/ericwbailey/enchilada/blob/master/src/main.scss)
+Loads all styling partials for the project, which are then compiled into CSS via Sass. [[More info](http://sass-lang.com/guide#topic-4)]
+
+###### [`_config.scss`](https://github.com/ericwbailey/enchilada/blob/master/src/_config.scss)
+Used to set global project variables, such as type size, line height, grid gutters, etc.
+
+###### [`_toggles.scss`](https://github.com/ericwbailey/enchilada/blob/master/src/_toggles.scss)
+Used to set modes and toggles in the generated stylesheet. Modes are used to audit the page's styling, while toggles control the generation of functional CSS classes. enchilada primarily relies on Sass' `@mixin` functionality to generate efficient selectors, but invoking functional classes directly in the HTML may be desirable in certain situations. [[More info](https://marcelosomers.com/writing/rationalizing-functional-css/)]
+
+###### [`_shame.scss`](https://github.com/ericwbailey/enchilada/blob/master/src/_shame.scss): Temporarily contains hacky, quick-fix Sass in a single location until it can be refactored at a later date. [[More info](http://csswizardry.com/2013/04/shame-css/)]
+
+##### [`manifest.json`](https://github.com/ericwbailey/enchilada/blob/master/src/manifest.json)
+A centralized location for web application metadata. Used by Android Chrome for titling and icons. [[More info](https://www.w3.org/2008/webapps/manifest/)]
+
+##### [`robots.txt`](https://github.com/ericwbailey/enchilada/blob/master/src/robots.txt)
+Instructions specifying behavior for automated scripts that that search the web. [[More info](http://www.robotstxt.org/)]
 
 #### Subdirectories
 
@@ -165,16 +179,16 @@ Files and folders created from different processes and scripts that aren't inclu
 
 ### Files
 
-- `npm-debug.log`: A record of errors when trying to work with [NPM](https://www.npmjs.com/). Useful for [submitting bug reports](https://github.com/ericwbailey/enchilada/blob/master/CONTRIBUTING.md#submitting-issues).
-- `elements/icon-sprite.svg`: A [spritesheet of all SVG icons](https://css-tricks.com/svg-sprites-use-better-icon-fonts/). To include an icon in the spritesheet, prepend `icon-` onto the SVG's filename.
+#### `npm-debug.log`
+A record of errors when trying to work with [NPM](https://www.npmjs.com/). Useful for [submitting bug reports](https://github.com/ericwbailey/enchilada/blob/master/CONTRIBUTING.md#submitting-issues).
+
+#### `elements/icon-sprite.svg`
+A [spritesheet of all SVG icons](https://css-tricks.com/svg-sprites-use-better-icon-fonts/). To include an icon in the spritesheet, prepend `icon-` onto the SVG's filename.
 
 ### Directories
 
 #### `.build/`
 This directory is where the stitched together files making up the site you are currently making edits to are generated. `.build/` is a hidden directory to reinforce that completed features should be generated in `docs/` and uploaded. **Do not** make modifications to this directory, as they will be overwritten
-
-#### `.sass-cache/`
-Directory containing a temporary cache used by Sass to make compiling faster. [[More info](http://stackoverflow.com/questions/14934800/why-does-sass-cache-folder-get-created)]
 
 #### `.test/`
 Like `.build/`, `.test/` is a hidden director and should not have modifications made to it. When you are happy with the state of build, generate the test site to audit it to see if everything works as a quality assurance step before deploying. The Gulp tasks will minifiy and optimize the test code.
