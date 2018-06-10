@@ -49,6 +49,9 @@ Provides instructions on how to help out with the project. [[More info](https://
 ##### [`.gitattributes`](https://github.com/ericwbailey/enchilada/blob/master/.gitattributes)
 Tells Git which files are binary and which are text/code. [[More info](https://github.com/alexkaratarakis/gitattributes)]
 
+##### [`.git-enforcer.yml`](https://github.com/ericwbailey/enchilada/blob/master/git-enforcer.yml)
+Configuration for a bot that helps validate Issues and Pull requests. [[More info](https://github.com/Schachte/Git-Enforcer)]
+
 ##### [`.gitignore`](https://github.com/ericwbailey/enchilada/blob/master/.gitignore)
 Tells Git which files and directories to leave out of source control. [[More info](https://help.github.com/articles/ignoring-files/)]
 
