@@ -59,6 +59,7 @@ A piece about perspective](https://medium.com/@jsaito/is-this-my-interface-or-yo
 - [My 6 Point Microcopy Checklist for Non-UX Writers](https://medium.com/swlh/my-6-point-microcopy-checklist-for-non-ux-writers-634eb52b29c9)
 - [UX Writing: The case for user-centric language](http://boxesandarrows.com/ux-writing-the-case-for-user-centric-language/)
 - [Weak Words Kill Experiences](https://uxplanet.org/weak-words-kill-experiences-3c1b48960ce0?ref=uxdesignweekly#.1atcwye0p)
+- [Web copy techniques that alienate users, and why not to use them](https://medium.com/inside-design/web-copy-techniques-that-alienate-users-and-why-not-to-use-them-73490a80c12c)
 - [What is readability and why should content editors care about it?](http://centerforplainlanguage.org/what-is-readability/)
 - [Writing Accessible Content](https://foxland.fi/writing-accessible-content/)
 
