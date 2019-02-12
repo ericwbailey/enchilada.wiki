@@ -64,6 +64,7 @@ A piece about perspective](https://medium.com/@jsaito/is-this-my-interface-or-yo
 - [Web copy techniques that alienate users, and why not to use them](https://medium.com/inside-design/web-copy-techniques-that-alienate-users-and-why-not-to-use-them-73490a80c12c)
 - [What is readability and why should content editors care about it?](http://centerforplainlanguage.org/what-is-readability/)
 - [Writing Accessible Content](https://foxland.fi/writing-accessible-content/)
+- [A Thorough Guide to Website Copywriting](https://www.jackkinsella.ie/articles/website-copywriting)
 
 
 ### CSS/Sass
