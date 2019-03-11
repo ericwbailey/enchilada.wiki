@@ -44,6 +44,7 @@ These links and terms help with understanding enchilada's general approach:
     - What next?
 - [Inverted Pyramid: Writing for Comprehension](https://www.nngroup.com/articles/inverted-pyramid/)
 - [7 guidelines for writing accessible microcopy](https://blog.prototypr.io/7-guidelines-for-writing-accessible-microcopy-8d52575f5d8e)
+- [Here's the CIA's "Phoenix Checklist" for thinking about problems](https://boingboing.net/2019/02/28/heres-the-cias-phoenix-c.html)
 - [18F Content Guide](https://pages.18f.gov/content-guide/)
 - [50 questions to ask while developing user and technical documentation](https://medium.com/ispsystem/50-questions-to-ask-while-developing-user-and-technical-documentation-56c8fc5afc98)
 - [Three Requirements of Good Microcopy](http://marli.us/three-requirements-good-microcopy/)
