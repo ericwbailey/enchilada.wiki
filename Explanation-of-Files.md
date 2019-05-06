@@ -14,6 +14,9 @@ Helps to define a consistent coding style between different developers and code 
 ##### [`.htmlhintrc`](https://github.com/ericwbailey/enchilada/blob/master/.htmlhintrc)
 Provides warnings for common HTML errors. [[More info](http://htmlhint.com/)]
 
+##### [`jsconfig.json`](https://github.com/ericwbailey/enchilada/blob/master/jsconfig.json)
+Instructions for VS Code on how to treat project files and directories. [[More info](https://code.visualstudio.com/docs/languages/jsconfig)]
+
 ##### [`.jshintrc`](https://github.com/ericwbailey/enchilada/blob/master/.jshintrc)
 Provides warnings for common JavaScript errors. [[More info](http://jshint.com/about/)]
 
